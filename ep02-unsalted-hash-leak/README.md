@@ -1,5 +1,7 @@
 # EP02: the unsalted hash leak
 
+Video: https://youtu.be/WInfu3jWTUs
+
 Two examples from the episode. Both are standard-library Python 3.
 
 ## `verify_title.py`: why the commitments leaked
