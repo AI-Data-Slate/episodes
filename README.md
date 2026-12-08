@@ -7,6 +7,7 @@ One folder per episode. Each folder has its own README with what the example sho
 |---|---|---|
 | [`ep01-ternary-bonsai/`](ep01-ternary-bonsai/) | Bonsai 2.5 on an RTX 3080? 27B Ternary Tested vs Inkling & Qwen | placeholder, examples pending |
 | [`ep02-unsalted-hash-leak/`](ep02-unsalted-hash-leak/) | Did Anthropic Break Encryption? No. | runnable |
+| [`cracking-rsa/`](cracking-rsa/) | Cracking RSA: Home CPU vs Colab GPU Credits (Field Slate 07 & COOKED 101 #04) | runnable |
 
 ## Conventions
 
