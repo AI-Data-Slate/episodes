@@ -2,6 +2,8 @@
 
 Video: https://youtu.be/WInfu3jWTUs
 
+Transcript: [`transcript.md`](transcript.md)
+
 Two examples from the episode. Both are standard-library Python 3.
 
 ## `verify_title.py`: why the commitments leaked
