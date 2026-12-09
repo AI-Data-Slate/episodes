@@ -11,7 +11,7 @@ One folder per episode. Each folder has a README with chapters/sources and a ful
 | [`ep04-anthropic-model-delay/`](ep04-anthropic-model-delay/) | EP04: Anthropic Delays Its Next Model. Here's What It Proposes | [YouTube](https://youtu.be/2Gap-bwwR7c) | transcript |
 | [`ep06-ai-slop-factories/`](ep06-ai-slop-factories/) | EP06: AI Slop Factories: Are You Paying for Their Tokens? | [YouTube](https://youtu.be/FEvX1bsebmI) | transcript |
 | [`ep07-chrome-2027-encryption-cutoff/`](ep07-chrome-2027-encryption-cutoff/) | EP07: Chrome's Ides of March 2027 Encryption Cutoff. Is RSA Safe? | [YouTube](https://youtu.be/44RK18QI2u8) | transcript (see also cracking-rsa/) |
-| [`ep08-abc-conjecture-lean/`](ep08-abc-conjecture-lean/) | EP08: Claude's abc Conjecture & Lean Proofs? We Compiled Them | pending public release | transcript (pending public release) |
+| [`ep08-abc-conjecture-lean/`](ep08-abc-conjecture-lean/) | EP08: Claude's abc Conjecture & Lean Proofs? We Compiled Them | [YouTube](https://youtu.be/tiCQupbeyxQ) | transcript |
 | [`cracking-rsa/`](cracking-rsa/) | Cracking RSA: Home CPU vs Colab GPU Credits (Field Slate 07 & COOKED 101 #04) | [Field Slate 07](https://youtube.com/shorts/3n5n9FEydio), [COOKED 101 #04](https://youtube.com/shorts/f_2OajrK-w4) | runnable |
 
 *Note: EP05 was never released.*

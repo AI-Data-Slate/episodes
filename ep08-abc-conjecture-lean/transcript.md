@@ -1,6 +1,6 @@
 # EP08 Transcript: Claude's abc Conjecture & Lean Proofs? We Compiled Them
 
-Video: pending public release
+Video: https://youtu.be/tiCQupbeyxQ
 
 Generated from the episode's timed caption track (`SRT`).
 
