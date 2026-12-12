@@ -13,9 +13,10 @@ One folder per episode. Each folder has a README with chapters/sources and a ful
 | [`ep07-chrome-2027-encryption-cutoff/`](ep07-chrome-2027-encryption-cutoff/) | EP07: Chrome's Ides of March 2027 Encryption Cutoff. Is RSA Safe? | [YouTube](https://youtu.be/44RK18QI2u8) | transcript (see also cracking-rsa/) |
 | [`ep08-abc-conjecture-lean/`](ep08-abc-conjecture-lean/) | EP08: Claude's abc Conjecture & Lean Proofs? We Compiled Them | [YouTube](https://youtu.be/tiCQupbeyxQ) | transcript |
 | [`ep09-ban-math/`](ep09-ban-math/) | EP09: Anthropic Banned Breaking Encryption. Is Math Included? | [YouTube](https://youtu.be/4xIk8BomUD4) | lab + transcript |
+| [`ep11-gaberil-secret-language/`](ep11-gaberil-secret-language/) | EP11: Gaberil: Can a Linguist Read Anthropic's Secret Language? | [YouTube](https://youtu.be/zfp0p5j51wc), [Dr. Z Short](https://youtube.com/shorts/NhzgYcAnf3s) | transcript + sources |
 | [`cracking-rsa/`](cracking-rsa/) | Cracking RSA: Home CPU vs Colab GPU Credits (Field Slate 07 & COOKED 101 #04) | [Field Slate 07](https://youtube.com/shorts/3n5n9FEydio), [COOKED 101 #04](https://youtube.com/shorts/f_2OajrK-w4) | runnable |
 
-*Note: EP05 was never released.*
+*Note: EP05 and EP10 were not released.*
 
 ## Conventions
 
