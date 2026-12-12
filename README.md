@@ -18,6 +18,10 @@ One folder per episode. Each folder has a README with chapters/sources and a ful
 
 *Note: EP05 and EP10 were not released.*
 
+## Website
+
+The episode archive is published at [ai-data-slate.github.io](https://ai-data-slate.github.io/) by [`AI-Data-Slate/ai-data-slate.github.io`](https://github.com/AI-Data-Slate/ai-data-slate.github.io). Nothing to do here beyond pushing: a new `epNN-*` folder with a `README.md` containing `Video: https://youtu.be/<id>` and a `transcript.md` on `main` triggers a site rebuild (via `repository_dispatch` if `SITE_DISPATCH_TOKEN` is configured; otherwise the site's daily 06:17 UTC build picks it up). The generated post carries the embed, chapters, sources, lab links and the full transcript automatically.
+
 ## Conventions
 
 - Every episode folder includes at least a `README.md` and a full timestamped `transcript.md` generated from the episode's caption track.

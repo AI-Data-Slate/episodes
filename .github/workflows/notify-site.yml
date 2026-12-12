@@ -1,0 +1,31 @@
+name: Notify site repo of new episodes
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      # SITE_DISPATCH_TOKEN is optional. If it is not configured (the default),
+      # the site repo's daily 06:17 UTC build still picks up new episodes.
+      - name: Trigger AI Data Slate site rebuild
+        env:
+          TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "SITE_DISPATCH_TOKEN not configured; relying on the site repo's daily schedule and manual dispatch."
+            exit 0
+          fi
+          curl -sS -f -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            https://api.github.com/repos/AI-Data-Slate/ai-data-slate.github.io/dispatches \
+            -d '{"event_type":"episodes-updated"}'
+          echo "repository_dispatch delivered"
