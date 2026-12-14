@@ -4,6 +4,8 @@ Video: https://youtu.be/tiCQupbeyxQ
 
 Did Claude prove the abc conjecture? The archive Levent Alpöge released is 41 Lean statements that compile, and every headline theorem still rests on sorry. We re-ran the compile four times to check, then asked whether this math could build the next AI.
 
+Published: 2026-12-09
+
 ## Files
 
 - [`transcript.md`](transcript.md) — Full timestamped, speaker-labeled episode transcript.

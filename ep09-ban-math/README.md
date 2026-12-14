@@ -4,6 +4,8 @@ Video: https://youtu.be/4xIk8BomUD4
 
 Anthropic's Dec 8, 2026 usage-policy change blocks using Claude to break widely used encryption, or to solve the maths problems that encryption relies on. We ran 665 recorded calls across 45 prompts (CLI, hosted, and local routes, three runs each) to see what actually passes, what falls back, and what hits a wall.
 
+Published: 2026-12-09
+
 ## Files
 
 - [`transcript.md`](transcript.md) — Full timestamped, speaker-labeled episode transcript.

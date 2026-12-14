@@ -1,6 +1,8 @@
 # Cracking RSA: small keys on Colab GPU vs. real-world encryption
 
-Reproducible examples for the AI Data Slate RSA cracking Shorts:
+Reproducible examples for the AI Data Slate RSA cracking Shorts.
+
+Published: 2026-12-07
 
 - **Field Slate 07 (Home CPU scaling):** https://youtube.com/shorts/3n5n9FEydio
 - **COOKED 101 #04 (Colab GPU credits vs CPU GNFS):** https://youtube.com/shorts/f_2OajrK-w4

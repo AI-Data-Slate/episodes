@@ -4,6 +4,8 @@ Video: https://youtu.be/2Gap-bwwR7c
 
 Anthropic delays pre-training its next model at least six weeks, from November to January, and its CEO asks for a law that pauses the frontier 60 to 90 days. Here is what is actually proposed, who it costs, and the strange week around it.
 
+Published: 2026-12-03
+
 ## Files
 
 - [`transcript.md`](transcript.md) — Full timestamped, speaker-labeled episode transcript.

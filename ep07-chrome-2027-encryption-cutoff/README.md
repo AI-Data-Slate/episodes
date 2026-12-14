@@ -4,6 +4,8 @@ Video: https://youtu.be/44RK18QI2u8
 
 Post-quantum encryption just went from planning to deadline: Chrome picked the Ides of March (March 15, 2027) for its P-256 certificate-authority cutoff, the NSA says move now, and the question the shelf keeps asking is whether RSA is safe. Here is what the government actually said, and what it left blank.
 
+Published: 2026-12-06
+
 ## Files
 
 - [`transcript.md`](transcript.md) — Full timestamped, speaker-labeled episode transcript.
