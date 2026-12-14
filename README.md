@@ -25,6 +25,7 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 ## Shorts
 
+- 2026-12-14 · [COOKED 101 #07 | How a Vite Bug Put AI Logins at Risk](https://youtube.com/shorts/fqhQTfbYD2I) · [Notes](shorts/vite/) · [Transcript](shorts/vite/transcript.md)
 - 2026-12-13 · [Why No Chat? Inkling 2 Mini Base Explained](https://youtube.com/shorts/RmMsmhBZx3o) · [Notes](shorts/inkling-base/) · [Transcript](shorts/inkling-base/transcript.md)
 - 2026-12-13 · [COOKED 101 #06 | AI Hackers Took the NetHack Bait](https://youtube.com/shorts/bkC9Yen3gZ4) · [Notes](shorts/nethack/) · [Transcript](shorts/nethack/transcript.md)
 - 2026-12-13 · [Math War: OpenAI v Anthropic on ABC, Riemann & Schanuel](https://youtube.com/shorts/3VD-MGsVC-w) · [Notes](shorts/math-war/) · [Transcript](shorts/math-war/transcript.md)
