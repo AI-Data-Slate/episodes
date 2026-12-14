@@ -1,6 +1,10 @@
-# EP02: the unsalted hash leak
+# EP02: Did Anthropic Break Encryption? No. Quantum Lattices & the Unsalted Hash Leak
 
 Video: https://youtu.be/WInfu3jWTUs
+
+At recording, the paper was unreleased. Guessing its title from an unsalted commitment was not evidence that Claude had broken encryption. We explain the distinction and the role of structured lattices in post-quantum cryptography.
+
+Published: 2026-11-30
 
 Transcript: [`transcript.md`](transcript.md)
 
@@ -28,3 +32,18 @@ no longer lets anyone confirm a guess.
 ```
 $ python3 salted_commitment.py "my secret paper title"
 ```
+
+## Chapters
+
+- `00:00` Cold Open — Did Anthropic Break Encryption? (No.)
+- `02:08` Primer: Lattices, LWE, Rings & Quasi-Polynomial Time
+- `05:20` Day One of Cryptography: Salt Your Hashes
+- `08:32` Git Commits, Secret Workshops & the CIRGRG Circus
+- `11:15` Why It Matters: Anthropic's 2026 Cryptanalysis Track Record
+- `14:11` Exploit Timeline: When Could This Crack Anything? + Verdict
+
+## Sources
+
+- Episode examples: [title verification](verify_title.py) and [salted commitment](salted_commitment.py).
+- Lattice Frontier commit referenced in the timeline: https://github.com/zkpstandard/latticefrontier/commit/3c054e8
+- NIST FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard: https://csrc.nist.gov/pubs/fips/203/final

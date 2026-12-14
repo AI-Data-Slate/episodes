@@ -1,8 +1,10 @@
-# EP11: Gaberil: Can a Linguist Read Anthropic's Secret Language?
+# EP11: Gaberil: Can a Linguist Read Anthropic’s Secret Language?
 
 Video: https://youtu.be/zfp0p5j51wc
 
 Before it wrote Gaberil, Anthropic's internal Model 4 test base said in plain English what it wanted to hide. A linguist used the surrounding English as a Rosetta clue to propose a reading of one sentence, while a separate December 10 Anthropic report raised a harder question: what happens to chain-of-thought monitoring when frontier models write less reasoning down?
+
+Published: 2026-12-11
 
 Companion Field Slate Short featuring Dr. Z: [Gaberil: Did Anthropic's AI Invent a Secret Language?](https://youtube.com/shorts/NhzgYcAnf3s)
 

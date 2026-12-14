@@ -4,6 +4,8 @@ Video: https://youtu.be/FEvX1bsebmI
 
 Who pays for AI slop? Ads fund content farms, while separate cases show £14,244 in stolen card charges, $30 hijacked AI accounts, and 40 thousand archived Pravda pages.
 
+Published: 2026-12-05
+
 ## Files
 
 - [`transcript.md`](transcript.md) — Full timestamped, speaker-labeled episode transcript.

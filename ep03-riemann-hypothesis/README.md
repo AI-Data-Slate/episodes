@@ -4,6 +4,8 @@ Video: https://youtu.be/VY23E3ouSck
 
 Did AI prove the Riemann hypothesis? A mathematician working with Claude did, in 17 million machine-checked lines nobody yet understands. Here is what that means.
 
+Published: 2026-12-02
+
 ## Files
 
 - [`transcript.md`](transcript.md) — Full timestamped, speaker-labeled episode transcript.
@@ -24,7 +26,8 @@ Did AI prove the Riemann hypothesis? A mathematician working with Claude did, in
 - Einstein test, Demis Hassabis with Varun Mayya, 19 Feb 2026 (21:52): https://www.youtube.com/watch?v=Me6a99Hk-as
 - Thomas Bloom's reply, 17 Oct 2025: https://x.com/thomasfbloom/status/1979254235075059732
 - The deleted post, as reported by TechCrunch: https://techcrunch.com/2025/10/19/openais-embarrassing-math/
-- 700 "open" Erdős problems, 13 resolved: https://arxiv.org/abs/2601.22401
+- 700 "open" Erdős problems, 13 results: https://arxiv.org/abs/2601.22401
+- Clarification: Table 1 lists two autonomous novel solutions, two partial solutions, four independent rediscoveries and five literature identifications. The episode’s four/nine shorthand includes the two partial results, not four complete novel solutions. The abstract uses a different five/eight split. See https://arxiv.org/html/2601.22401v3
 - Proof search, 9 of 353: https://arxiv.org/abs/2605.22763
 - Hassabis on verifiable domains, Masters of Scale, 5 Nov 2026: https://www.youtube.com/watch?v=x7Z_1miRWB8
 - OpenAI's 722 manuscripts and "approximately 4,000 problems": https://github.com/openai/math

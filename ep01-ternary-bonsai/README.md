@@ -4,6 +4,8 @@ Video: https://youtu.be/JnkBDJFLqNc
 
 Testing PrismML's Ternary Bonsai 2.5 27B (1.76 bpw, 5.9 GB weights) on an RTX 3080 12GB at 32K context (10.8 GiB actual VRAM in use, 94 tok/s with MTP speculative decoding) and comparing it against Inkling 2 Mini and Qwen.
 
+Published: 2026-11-30
+
 ## Files
 
 - [`transcript.md`](transcript.md) — Full timestamped, speaker-labeled episode transcript.
@@ -16,3 +18,8 @@ Testing PrismML's Ternary Bonsai 2.5 27B (1.76 bpw, 5.9 GB weights) on an RTX 30
 - `05:38` What it takes to run it, and three gotchas
 - `07:27` Bonsai 2.5 vs Inkling 2 Mini vs Qwen
 - `10:10` Verdict: who should run it
+
+## Sources
+
+- PrismML model card and quantizations: https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+- The RTX 3080 timings are AI Data Slate measurements, not vendor benchmarks.

@@ -1,4 +1,4 @@
-# EP11 Transcript: Gaberil: Can a Linguist Read Anthropic's Secret Language?
+# EP11 Transcript: Gaberil: Can a Linguist Read Anthropic’s Secret Language?
 
 Video: https://youtu.be/zfp0p5j51wc
 
