@@ -25,6 +25,8 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 ## Shorts
 
+- 2026-12-15 · [DeepSeek V4.1 Flash: Same Model, 2.4x Cost by Harness](https://youtube.com/shorts/dY5eec03Us8) · [Notes](shorts/deepseek-v41-flash-harnesses/) · [Transcript](shorts/deepseek-v41-flash-harnesses/transcript.md)
+- 2026-12-15 · [DeepSeek V4.1 Flash Tested: 13 Cents Beats Astra?](https://youtube.com/shorts/YHphV8eYc6c) · [Notes](shorts/deepseek-v41-flash-multirun/) · [Transcript](shorts/deepseek-v41-flash-multirun/transcript.md)
 - 2026-12-15 · [Kimi K3.1 Free NIM vs Paid OpenRouter ($1.59) Bench](https://youtube.com/shorts/nTlaZT4fCs0) · [Notes](shorts/kimi-k31-openrouter/) · [Transcript](shorts/kimi-k31-openrouter/transcript.md)
 - 2026-12-15 · [ZAYA1.5-8B Diffusion on RTX 3080: Fast, 0/3 Code](https://youtube.com/shorts/w-jg7C_Yb8E) · [Notes](shorts/zaya15-diffusion/) · [Transcript](shorts/zaya15-diffusion/transcript.md)
 - 2026-12-14 · [COOKED 101 #07 | How a Vite Bug Put AI Logins at Risk](https://youtube.com/shorts/fqhQTfbYD2I) · [Notes](shorts/vite/) · [Transcript](shorts/vite/transcript.md)
