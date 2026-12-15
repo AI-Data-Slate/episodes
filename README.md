@@ -25,6 +25,7 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 ## Shorts
 
+- 2026-12-15 · [Kimi K3.1 Free NIM vs Paid OpenRouter ($1.59) Bench](https://youtube.com/shorts/nTlaZT4fCs0) · [Notes](shorts/kimi-k31-openrouter/) · [Transcript](shorts/kimi-k31-openrouter/transcript.md)
 - 2026-12-15 · [ZAYA1.5-8B Diffusion on RTX 3080: Fast, 0/3 Code](https://youtube.com/shorts/w-jg7C_Yb8E) · [Notes](shorts/zaya15-diffusion/) · [Transcript](shorts/zaya15-diffusion/transcript.md)
 - 2026-12-14 · [COOKED 101 #07 | How a Vite Bug Put AI Logins at Risk](https://youtube.com/shorts/fqhQTfbYD2I) · [Notes](shorts/vite/) · [Transcript](shorts/vite/transcript.md)
 - 2026-12-13 · [Why No Chat? Inkling 2 Mini Base Explained](https://youtube.com/shorts/RmMsmhBZx3o) · [Notes](shorts/inkling-base/) · [Transcript](shorts/inkling-base/transcript.md)
