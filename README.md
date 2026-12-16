@@ -9,6 +9,7 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 | Published | Episode | Watch | Resources |
 |---|---|---|---|
+| 2026-12-15 | EP15: The Lean Proof Passed. Did It Prove the Right Thing? | [YouTube](https://youtu.be/bo6JNsaiQ_k) | [Notes](ep15-lean-proof-passed/) · [Transcript](ep15-lean-proof-passed/transcript.md) |
 | 2026-12-15 | EP14: AI and Encryption: What the Public Record Shows | [YouTube](https://youtu.be/zkcCryW6-HE) | [Notes](ep14-ai-and-encryption/) · [Transcript](ep14-ai-and-encryption/transcript.md) |
 | 2026-12-13 | EP13: OpenAI’s New Arithmetic Tensor Geometry | [YouTube](https://youtu.be/U0CFWe21Aec) | [Notes](ep13-arithmetic-tensor-geometry/) · [Transcript](ep13-arithmetic-tensor-geometry/transcript.md) |
 | 2026-12-13 | EP12: The AI Math War: Who Checks What Lean Can’t? | [YouTube](https://youtu.be/X9q0ByEZqaw) | [Notes](ep12-ai-math-war/) · [Transcript](ep12-ai-math-war/transcript.md) |
