@@ -57,6 +57,11 @@ Adept Ferrum Vox and Os Capitis IX check the dated public record around Levent A
 - DeepMind README (dafc97c4): https://raw.githubusercontent.com/google-deepmind/formal-conjectures/dafc97c4/README.md
 - MIT ERHBridge.lean (2026-12-14): https://math.mit.edu/~drew/alpoge-anon-claude/bridges/ERHBridge.lean
 - MIT ERHBridge.log (2026-12-14): https://math.mit.edu/~drew/alpoge-anon-claude/bridges/ERHBridge.log
+- Waterloo GRH page (Michael Rubinstein, 2026-12-11): https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/
+- OpenAI math history.md (2026-12-12): https://raw.githubusercontent.com/openai/math/0a7d702ba75d/history.md
+- Hanul Jeon X post (FxTwitter, 2026-12-14): https://api.fxtwitter.com/hanuljeon95/status/2132606912575222056
+- CNBC (Kirsten Davies / Anthropic, 2026-12-15): https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html
+- Anthropic joint statement on cryptography (2026-12-05): https://www.anthropic.com/news/joint-statement-cryptography
 
 ## Disclosure
 
