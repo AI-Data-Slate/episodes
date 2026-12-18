@@ -1,0 +1,125 @@
+{
+  "ok": true,
+  "width": 1536,
+  "height": 1872,
+  "transparent_rgb_residue": 0,
+  "errors": [],
+  "warnings": [],
+  "filled_states": [
+    "idle",
+    "running-right",
+    "running-left",
+    "waving",
+    "jumping",
+    "failed",
+    "waiting",
+    "running",
+    "review"
+  ],
+  "total_populated_cells": 72,
+  "rows": {
+    "idle": {
+      "row": 0,
+      "frames": 8,
+      "hermes_check_count": 6,
+      "median_w": 123,
+      "median_h": 151,
+      "max_w": 124,
+      "max_h": 153,
+      "edge_touches": 0
+    },
+    "running-right": {
+      "row": 1,
+      "frames": 8,
+      "hermes_check_count": 8,
+      "median_w": 134,
+      "median_h": 166,
+      "max_w": 137,
+      "max_h": 168,
+      "edge_touches": 0
+    },
+    "running-left": {
+      "row": 2,
+      "frames": 8,
+      "hermes_check_count": 8,
+      "median_w": 134,
+      "median_h": 166,
+      "max_w": 137,
+      "max_h": 168,
+      "edge_touches": 0
+    },
+    "waving": {
+      "row": 3,
+      "frames": 8,
+      "hermes_check_count": 4,
+      "median_w": 130,
+      "median_h": 161,
+      "max_w": 141,
+      "max_h": 170,
+      "edge_touches": 0
+    },
+    "jumping": {
+      "row": 4,
+      "frames": 8,
+      "hermes_check_count": 5,
+      "median_w": 112,
+      "median_h": 149,
+      "max_w": 117,
+      "max_h": 172,
+      "edge_touches": 0
+    },
+    "failed": {
+      "row": 5,
+      "frames": 8,
+      "hermes_check_count": 8,
+      "median_w": 117,
+      "median_h": 162,
+      "max_w": 122,
+      "max_h": 162,
+      "edge_touches": 0
+    },
+    "waiting": {
+      "row": 6,
+      "frames": 8,
+      "hermes_check_count": 6,
+      "median_w": 126,
+      "median_h": 151,
+      "max_w": 135,
+      "max_h": 154,
+      "edge_touches": 0
+    },
+    "running": {
+      "row": 7,
+      "frames": 8,
+      "hermes_check_count": 6,
+      "median_w": 133,
+      "median_h": 155,
+      "max_w": 138,
+      "max_h": 156,
+      "edge_touches": 0
+    },
+    "review": {
+      "row": 8,
+      "frames": 8,
+      "hermes_check_count": 6,
+      "median_w": 178,
+      "median_h": 141,
+      "max_w": 179,
+      "max_h": 150,
+      "edge_touches": 0
+    }
+  },
+  "meta": {
+    "source": "skull-ix-bust.webp",
+    "self_test": false,
+    "skull_boost": 1.15,
+    "base_scale": 0.3391,
+    "compacted_size": [
+      348,
+      420
+    ],
+    "scale_hint": 0.9,
+    "note_hermes_frames_per_state": "All 8 columns are packed cleanly per row (1536x1872). Upstream agent/pet/render.py currently caps non-roam rows at FRAMES_PER_STATE=6 while running-right, running-left, and failed render all 8."
+  },
+  "webp_bytes": 1530318
+}

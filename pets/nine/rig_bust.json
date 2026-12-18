@@ -1,0 +1,16 @@
+{
+  "source": "skull-ix-bust.webp",
+  "source_url": "https://raw.githubusercontent.com/AI-Data-Slate/ai-data-slate.github.io/main/static/art/skull-ix-bust.webp",
+  "notes": "Public Os Capitis IX bust cut-out (348x420 RGBA) facing picture-right. Approximate pixel landmarks for spritesheet v2.",
+  "skull_center": [165, 224],
+  "optic": [280, 231],
+  "dish": [269, 42],
+  "thruster": [196, 398],
+  "jaw_y": 310,
+  "scroll_y": 355,
+  "candles": [
+    [147, 52],
+    [173, 30],
+    [198, 60]
+  ]
+}
