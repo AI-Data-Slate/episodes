@@ -16,6 +16,12 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
+      # Convention: episode READMEs use the canonical short link
+      # `Video: https://youtu.be/<11-char id>`. The site generator (build.py
+      # YOUTUBE_ID) also accepts youtube.com watch/shorts/embed URLs, and Shorts
+      # archive cards accept youtube.com/shorts. This check is deliberately
+      # stricter for numbered episodes so the archive stays uniform; it never
+      # rejects anything the generator needs.
       - name: Verify the site generator's episode inputs
         shell: bash
         run: |
