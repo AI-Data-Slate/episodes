@@ -28,8 +28,8 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 ## Shorts
 
+- 2026-12-22 · [OpenAI EIM1 Agents Got Married. We Sent an RSVP.](https://youtube.com/shorts/xJ14JazbnyY) · [Notes](shorts/openai-eim1-parody/) · [Transcript](shorts/openai-eim1-parody/transcript.md)
 - 2026-12-22 · [Timothée Chalamet's AI Plea on SNL: No Clue, Guardrails Now](https://youtube.com/shorts/SZK4LKlyvyM) · [Notes](shorts/chalamet-snl-guardrails/) · [Transcript](shorts/chalamet-snl-guardrails/transcript.md)
-- 2026-12-21 · [OpenAI EIM1's Virtual Wedding: We Sent an RSVP (Parody)](https://youtube.com/shorts/10iziCFQidE) · [Notes](shorts/openai-eim1-parody/) · [Transcript](shorts/openai-eim1-parody/transcript.md)
 - 2026-12-21 · [Claude Sonnet 5.6: Same Price as 5.5, Twice the Cost?](https://youtube.com/shorts/9TSQpoY1WjM) · [Notes](shorts/claude-56-cost/) · [Transcript](shorts/claude-56-cost/transcript.md)
 - 2026-12-21 · [Mistral 5 Nano vs DeepSeek: Cheaper Tokens, Bigger Bill?](https://youtube.com/shorts/oSEmOT6EZIo) · [Notes](shorts/mistral-5-vs-deepseek/) · [Transcript](shorts/mistral-5-vs-deepseek/transcript.md)
 - 2026-12-21 · [Gemini Helium vs Claude Sonnet 5.5: 32¢ or 43¢ per Fix?](https://youtube.com/shorts/FLxaPKDNdC4) · [Notes](shorts/gemini-helium-vs-sonnet/) · [Transcript](shorts/gemini-helium-vs-sonnet/transcript.md)
