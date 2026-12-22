@@ -1,0 +1,145 @@
+name: vigil
+description: The Vigil - phosphor on black glass, brass, bone and candlelight
+# Fonts, cathedral plate, candles and censers come from the companion desktop plugin
+# in desktop-plugins/vigil-theme (this file still works without it).
+
+colors:
+  background: "#04140a"
+  ui_primary: "#c4ffce"
+  ui_accent: "#48f86c"
+  ui_text: "#ece0c2"
+  ui_label: "#b9954f"
+  ui_border: "#7a5c26"
+  ui_ok: "#48f86c"
+  ui_warn: "#f4b644"
+  ui_error: "#ff5a4a"
+  ui_tool: "#f4b644"
+  ui_thinking: "#7fae98"
+  banner_title: "#c4ffce"
+  banner_accent: "#48f86c"
+  banner_text: "#ece0c2"
+  banner_dim: "#a89a78"
+  banner_border: "#7a5c26"
+  prompt: "#c4ffce"
+  input_rule: "#b9954f"
+  response_border: "#b9954f"
+  shell_dollar: "#f4b644"
+  selection_bg: "#7a5c26"
+  session_label: "#e3a53c"
+  session_border: "#7a5c26"
+  status_bar_bg: "#15171a"
+  status_bar_text: "#ddd0b2"
+  status_bar_strong: "#c4ffce"
+  status_bar_dim: "#a89a78"
+  status_bar_good: "#48f86c"
+  status_bar_warn: "#f4b644"
+  status_bar_bad: "#ff8524"
+  status_bar_critical: "#ff5a4a"
+  voice_status_bg: "#15171a"
+  completion_menu_bg: "#15171a"
+  completion_menu_current_bg: "#166c2c"
+  completion_menu_meta_bg: "#15171a"
+  completion_menu_meta_current_bg: "#166c2c"
+  diff_added: "#0b3317"
+  diff_removed: "#3a0d0a"
+  diff_added_word: "#166c2c"
+  diff_removed_word: "#8f1d18"
+  syntax_string: "#f2d27e"
+  syntax_number: "#ff8524"
+  syntax_keyword: "#48f86c"
+  syntax_comment: "#7fae98"
+
+branding:
+  agent_name: The Vigil
+  prompt_symbol: "❯"
+
+tool_prefix: "┊"
+
+customCSS: |
+  :root.dark[data-custom-skin] {
+    --vg-brass: #b9954f; --vg-brass-dark: #7a5c26; --vg-amber: #f4b644; --vg-candle: #e3a53c;
+    --vg-hot: #c4ffce; --vg-phosphor: #48f86c; --vg-dim: #166c2c;
+    --vg-display: 'Cinzel', 'Trajan Pro', serif;
+    --vg-mono: 'Share Tech Mono', ui-monospace, monospace;
+    --vg-body: var(--dt-font-chosen, 'Spectral'), Georgia, serif;
+    --ui-green: #48f86c; --ui-red: #ff5a4a; --ui-yellow: #f4b644; --ui-orange: #ff8524;
+    --ui-cyan: #7fae98; --ui-warm: #e3a53c; --ui-status-warning: #f4b644;
+    --ui-success: #48f86c !important;
+    --ui-selection-background: rgba(185, 149, 79, .45);
+    --ui-inline-code-background: rgba(72, 248, 108, .09);
+    --ui-inline-code-foreground: #c4ffce;
+    --dt-user-bubble: rgba(43, 47, 51, .94);
+    --dt-user-bubble-border: #7a5c26 !important;
+    --dt-font-sans: var(--dt-font-chosen, 'Share Tech Mono'), ui-monospace, monospace, 'Noto Color Emoji', emoji !important;
+  }
+  :root.dark[data-shell='portal'][data-custom-skin] {
+    --portal-font-display: var(--dt-font-chosen, 'Cinzel'), 'Trajan Pro', serif;
+    --portal-font-body: var(--dt-font-chosen, 'Share Tech Mono'), var(--dt-font-sans);
+    --portal-font-signal: var(--dt-font-chosen, 'Share Tech Mono'), var(--dt-font-mono);
+    --portal-surface-canvas: #0b0906;
+    --portal-surface-stage-veil: rgba(4, 20, 10, .74);
+    --portal-surface-stage-veil-conversation: rgba(4, 20, 10, .88);
+    --portal-sidebar-background: #121413;
+    --portal-sidebar-panel-background: rgba(18, 20, 19, .84);
+    --portal-composer-fill: #15171a;
+    --portal-surface-card: #0d1a12;
+    --portal-settings-card: #0d1a12;
+    --portal-surface-elevated: #17191a;
+    --portal-surface-floating: #17191a;
+    --portal-stroke-divider: rgba(185, 149, 79, .34);
+    --portal-stroke-hairline: rgba(185, 149, 79, .34);
+    --portal-stroke-edge: rgba(185, 149, 79, .45);
+    --portal-stroke-floating: #7a5c26;
+    --portal-stroke-floating-menu: #7a5c26;
+    --portal-status-online: #48f86c;
+    --portal-status-pending: #f4b644;
+    --portal-status-attention: #f4b644;
+    --portal-radius-panel: 4px;
+    --portal-radius-frame: 5px;
+    --portal-radius-composer: 4px;
+    --artwork-image: var(--vigil-backdrop, linear-gradient(transparent));
+    --artwork-over: linear-gradient(rgba(11, 9, 6, .5));
+    --artwork-x: -147;
+    --artwork-y: -5;
+    --artwork-w: 1564;
+    --artwork-h: 880;
+  }
+  /* Leave the candles a gutter beside the conversation once the chat is wide enough. */
+  :root.dark[data-shell='portal'][data-custom-skin] [data-chat-surface] {
+    --portal-conversation-gutter: clamp(16px, 22cqw - 130px, 110px);
+  }
+  /* Brass rules: masthead, sidebar, composer. */
+  :root.dark[data-shell='portal'][data-custom-skin] [data-tree-group] > [data-panel-header]::after {
+    background-color: #7a5c26;
+  }
+  :root.dark[data-shell='portal'][data-custom-skin] [data-redesigned-composer] [data-slot='composer-surface'] {
+    box-shadow: 0 0 0 1px #7a5c26, 0 0 0 3px #0b0906, 0 0 0 4px rgba(185, 149, 79, .5), 0 8px 22px rgba(0, 0, 0, .55);
+  }
+  :root.dark[data-shell='portal'][data-custom-skin] [data-redesigned-composer] [data-slot='composer-surface']:has([data-slot='composer-rich-input']:focus-visible) {
+    box-shadow: 0 0 0 1px #48f86c, 0 0 0 3px #0b0906, 0 0 0 4px #b9954f, 0 0 20px rgba(72, 248, 108, .14);
+  }
+  /* The reply: Spectral prose, Cinzel heads, mono telemetry. Code keeps the app's mono (box drawing). */
+  :root.dark[data-custom-skin] [data-slot='aui_assistant-message-content'] .aui-md {
+    font-family: var(--vg-body);
+    font-size: 1.1em;
+    font-weight: 500;
+  }
+  :root.dark[data-custom-skin] [data-slot='aui_user-message-text'] { font-family: var(--vg-body); font-size: 1.08em; }
+  :root.dark[data-custom-skin] .aui-md :is(h1, h2, h3, h4) {
+    font-family: var(--vg-display);
+    font-weight: 700;
+    letter-spacing: .05em;
+    color: #d9b465;
+    text-shadow: 0 1px 0 #000, 0 0 16px rgba(227, 165, 60, .2);
+  }
+  :root.dark[data-custom-skin] .aui-md :is(h1, h2) { text-transform: uppercase; }
+  :root.dark[data-custom-skin] .aui-md strong { color: #f2d27e; font-weight: 600; }
+  :root.dark[data-custom-skin] .aui-md a { color: #48f86c; }
+  :root.dark[data-custom-skin] .aui-md blockquote { border-left: 2px solid #e3a53c; color: #ddd0b2; font-style: italic; }
+  :root.dark[data-custom-skin] .aui-md table { font-family: var(--vg-mono); }
+  :root.dark[data-custom-skin] .aui-md th { color: #f4b644; letter-spacing: .08em; text-transform: uppercase; }
+  :root.dark[data-custom-skin] .aui-md [data-slot='code-card'] {
+    border: 1px solid #166c2c;
+    background: repeating-linear-gradient(0deg, rgba(72, 248, 108, .025) 0 1px, transparent 1px 3px), #020a05;
+  }
+  :root.dark[data-custom-skin] [data-slot='tool-title'] { font-family: var(--vg-mono); color: #f4b644; }
