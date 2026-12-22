@@ -14,7 +14,7 @@ with 8 animation frames per state row and four visual polishes:
 Pure Pillow + Python standard library (no numpy/cv2 required).
 Defaults to the bundled public cut-out (`skull-ix-bust.webp` + `rig_bust.json`),
 and accepts any RGBA plate/rig via `--plate` and `--rig`.
-Use `--self-test` to synthesize a placeholder servo-skull without external assets.
+Use `--self-test` to synthesize a placeholder cyber-skull without external assets.
 """
 
 from __future__ import annotations
@@ -68,7 +68,7 @@ HERMES_ROW_CHECK_COUNTS: dict[str, int] = {
 PET_SLUG = "nine"
 PET_DISPLAY_NAME = "Nine (Os Capitis IX)"
 PET_DESCRIPTION = (
-    "Os Capitis IX — grimdark AI Data Slate servo-skull companion (v2 8-frame atlas)."
+    "Os Capitis IX — grimdark AI Data Slate cyber-skull companion (v2 8-frame atlas)."
 )
 
 
@@ -98,7 +98,7 @@ def _count_transparent_rgb_residue(img: Image.Image) -> int:
 
 
 def _build_synthetic_plate(width: int = 560, height: int = 1040) -> tuple[Image.Image, dict[str, Any]]:
-    """Create a synthetic grimdark servo-skull plate for --self-test."""
+    """Create a synthetic grimdark cyber-skull plate for --self-test."""
     img = Image.new("RGBA", (width, height), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     cx = width // 2
@@ -507,7 +507,7 @@ def _fx_thruster_plume(
 
 
 def _fx_vox_arcs(cell: Image.Image, origin: tuple[float, float], phase: float) -> Image.Image:
-    """Concentric brass/amber vox-chime greeting arcs from the servo-skull dish."""
+    """Concentric brass/amber vox-chime greeting arcs from the cyber-skull dish."""
     overlay = Image.new("RGBA", cell.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(overlay)
     ox, oy = origin
@@ -1120,7 +1120,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--plate",
         type=Path,
         default=SCRIPT_DIR / "skull-ix-bust.webp",
-        help="Path to source servo-skull PNG/WebP cut-out (default: bundled skull-ix-bust.webp).",
+        help="Path to source cyber-skull PNG/WebP cut-out (default: bundled skull-ix-bust.webp).",
     )
     parser.add_argument(
         "--rig",
@@ -1149,7 +1149,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--skull-boost", type=float, default=1.15, help="Vertical compaction factor for tall scroll plates.")
     parser.add_argument("--scale-hint", type=float, default=0.90, help="Recommended display.pet.scale value.")
     parser.add_argument("--no-previews", action="store_true", help="Skip writing nine_atlas.png and preview PNGs.")
-    parser.add_argument("--self-test", action="store_true", help="Synthesize a servo-skull plate and run full build + QA.")
+    parser.add_argument("--self-test", action="store_true", help="Synthesize a cyber-skull plate and run full build + QA.")
     parser.add_argument("--install", action="store_true", help="Copy spritesheet.webp and pet.json into <hermes-home>/pets/nine/.")
     parser.add_argument("--register", action="store_true", help="With --install and --hermes-root, call register_local_pet().")
     return parser.parse_args(argv)
@@ -1160,7 +1160,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.self_test:
         raw_plate, raw_rig = _build_synthetic_plate()
-        source_label = "synthetic://self-test-servo-skull"
+        source_label = "synthetic://self-test-cyber-skull"
     else:
         if not args.plate.is_file():
             print(f"[error] Source plate not found: {args.plate}", file=sys.stderr)
