@@ -3,7 +3,7 @@
 Transcripts, sources, and reproducible code examples from [AI Data Slate](https://www.youtube.com/@AIDataSlate) episodes.
 Each public video has notes and a timestamped transcript. The dates come from YouTube’s publication metadata. Episode folders also include chapters and, where applicable, runnable examples.
 
-[Full episodes](#full-episodes) · [Shorts](#shorts) · [Channel trailer](#channel-trailer) · [Companion pet](#companion-pet)
+[Full episodes](#full-episodes) · [Shorts](#shorts) · [Channel trailer](#channel-trailer) · [Hermes extras](#hermes-extras)
 
 ## Full episodes
 
@@ -60,9 +60,12 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 - 2026-12-05 · [AI Data Slate: Who Checked It? (Channel Trailer)](https://youtu.be/D2MLzC4e06s) · [Notes](trailer/) · [Transcript](trailer/transcript.md)
 
-## Companion pet
+## Hermes extras
+
+Add-ons for [Hermes Agent](https://github.com/NousResearch/hermes-agent), also listed on the [website](https://ai-data-slate.github.io/#extras).
 
 - **Nine (`Os Capitis IX`)** · [Package](pets/nine/) · [Spritesheet](pets/nine/spritesheet.webp) · [Companion plugin](pets/nine/nine-companion/plugin.js) · [Builder](pets/nine/build_nine_pet_v2.py) — shareable Hermes Agent pet spritesheet (`1536×1872`, 9 states × 8 frames), desktop companion plugin, and reproducible builder built from the public `skull-ix-bust.webp` cut-out.
+- **The Vigil (theme)** · [Package](themes/vigil/) · [Skin](themes/vigil/vigil.yaml) · [Desktop plugin](themes/vigil/vigil-theme/plugin.js) — phosphor, brass and candlelight, with animated candles, censers and incense.
 
 ## Website
 
