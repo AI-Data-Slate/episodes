@@ -1,4 +1,4 @@
-# Crusader Kings of Slop
+# Crusader Kings of Slop: Did AI Write Paradox's DLC?
 
 Video: https://youtube.com/shorts/645XJnuKu5c
 

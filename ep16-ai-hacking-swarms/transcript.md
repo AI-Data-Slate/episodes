@@ -1,4 +1,4 @@
-# EP16 Transcript: AI Hacking Swarms: ARTEX, PaperCut & Cloudflare Checked
+# EP16 Transcript: AI Hacking Swarms & ARTEX: Did They Break the Internet?
 
 Video: https://youtu.be/p_zonhPw898
 

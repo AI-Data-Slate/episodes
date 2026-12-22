@@ -1,4 +1,4 @@
-# COOKED 101 #07 | How a Vite Bug Put AI Logins at Risk
+# How a Vite Bug Put AI Logins at Risk | COOKED 101 #07
 
 Video: https://youtube.com/shorts/fqhQTfbYD2I
 

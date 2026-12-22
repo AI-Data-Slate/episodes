@@ -1,4 +1,4 @@
-# COOKED 101 #06 | AI Hackers Took the NetHack Bait
+# AI Hackers Took the NetHack Bait | COOKED 101 #06
 
 Video: https://youtube.com/shorts/bkC9Yen3gZ4
 
