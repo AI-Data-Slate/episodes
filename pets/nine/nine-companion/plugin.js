@@ -197,7 +197,7 @@ function createVoxSynth() {
 export default {
   id: ID,
   name: 'Nine Companion',
-  description: 'Os Capitis IX servo-skull speech bubbles, optional vox chimes, and quick controls.',
+  description: 'Os Capitis IX cyber-skull speech bubbles, optional vox chimes, and quick controls.',
 
   register(ctx) {
     const loadPrefs = () => {
@@ -439,7 +439,7 @@ export default {
                   jsx('h2', { className: 'text-base font-semibold text-foreground', children: 'Nine Companion' }),
                   jsx('p', {
                     className: 'text-xs text-(--ui-text-tertiary)',
-                    children: 'Os Capitis IX in-window servo-skull bubbles, chimes, and scale presets.'
+                    children: 'Os Capitis IX in-window cyber-skull bubbles, chimes, and scale presets.'
                   })
                 ]
               }),

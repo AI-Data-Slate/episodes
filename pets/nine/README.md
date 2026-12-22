@@ -1,6 +1,6 @@
 # Nine (Os Capitis IX) — Hermes Pet & Desktop Companion
 
-Shareable [Hermes Agent](https://github.com/NousResearch/hermes-agent) companion pet package for **Nine (`Os Capitis IX`)**, the servo-skull mascot of [AI Data Slate](https://www.youtube.com/@AIDataSlate).
+Shareable [Hermes Agent](https://github.com/NousResearch/hermes-agent) companion pet package for **Nine (`Os Capitis IX`)**, the cyber-skull mascot of [AI Data Slate](https://www.youtube.com/@AIDataSlate).
 
 Built from the public `skull-ix-bust.webp` cut-out (`348×420` RGBA, from [`AI-Data-Slate/ai-data-slate.github.io`](https://github.com/AI-Data-Slate/ai-data-slate.github.io/blob/main/static/art/skull-ix-bust.webp)) into the canonical `1536×1872` (8×9) Codex lossless RGBA WebP atlas.
 
@@ -59,7 +59,7 @@ python3 build_nine_pet_v2.py
 # Build from a custom plate & rig JSON
 python3 build_nine_pet_v2.py --plate path/to/plate.png --rig path/to/rig.json --out-dir ./out
 
-# Verify pipeline with a synthetic servo-skull placeholder
+# Verify pipeline with a synthetic cyber-skull placeholder
 python3 build_nine_pet_v2.py --self-test --out-dir /tmp/nine_selftest
 ```
 
