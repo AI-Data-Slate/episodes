@@ -1,4 +1,4 @@
-# Kimi K3.1 Free NIM vs Paid OpenRouter ($1.59) Bench
+# Kimi K3.1 Free vs Paid: What $1.59 Actually Bought
 
 Video: https://youtube.com/shorts/nTlaZT4fCs0
 

@@ -1,4 +1,4 @@
-# EP14 Transcript: AI and Encryption: What the Public Record Shows
+# EP14 Transcript: Did AI Break Encryption? What the NSA & Labs Actually Said
 
 Video: https://youtu.be/zkcCryW6-HE
 

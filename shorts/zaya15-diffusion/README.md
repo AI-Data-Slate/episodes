@@ -1,4 +1,4 @@
-# ZAYA1.5-8B Diffusion on RTX 3080: Fast, 0/3 Code
+# ZAYA1.5-8B Diffusion on RTX 3080: Fast, but Can It Code?
 
 Video: https://youtube.com/shorts/w-jg7C_Yb8E
 

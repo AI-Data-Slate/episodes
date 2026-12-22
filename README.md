@@ -9,9 +9,9 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 | Published | Episode | Watch | Resources |
 |---|---|---|---|
-| 2026-12-20 | EP16: AI Hacking Swarms: ARTEX, PaperCut & Cloudflare Checked | [YouTube](https://youtu.be/p_zonhPw898) | [Notes](ep16-ai-hacking-swarms/) · [Transcript](ep16-ai-hacking-swarms/transcript.md) |
+| 2026-12-20 | EP16: AI Hacking Swarms & ARTEX: Did They Break the Internet? | [YouTube](https://youtu.be/p_zonhPw898) | [Notes](ep16-ai-hacking-swarms/) · [Transcript](ep16-ai-hacking-swarms/transcript.md) |
 | 2026-12-15 | EP15: The Lean Proof Passed. Did It Prove the Right Thing? | [YouTube](https://youtu.be/bo6JNsaiQ_k) | [Notes](ep15-lean-proof-passed/) · [Transcript](ep15-lean-proof-passed/transcript.md) |
-| 2026-12-15 | EP14: AI and Encryption: What the Public Record Shows | [YouTube](https://youtu.be/zkcCryW6-HE) | [Notes](ep14-ai-and-encryption/) · [Transcript](ep14-ai-and-encryption/transcript.md) |
+| 2026-12-15 | EP14: Did AI Break Encryption? What the NSA & Labs Actually Said | [YouTube](https://youtu.be/zkcCryW6-HE) | [Notes](ep14-ai-and-encryption/) · [Transcript](ep14-ai-and-encryption/transcript.md) |
 | 2026-12-13 | EP13: OpenAI’s New Arithmetic Tensor Geometry | [YouTube](https://youtu.be/U0CFWe21Aec) | [Notes](ep13-arithmetic-tensor-geometry/) · [Transcript](ep13-arithmetic-tensor-geometry/transcript.md) |
 | 2026-12-13 | EP12: The AI Math War: Who Checks What Lean Can’t? | [YouTube](https://youtu.be/X9q0ByEZqaw) | [Notes](ep12-ai-math-war/) · [Transcript](ep12-ai-math-war/transcript.md) |
 | 2026-12-11 | EP11: Gaberil: Can a Linguist Read Anthropic’s Secret Language? | [YouTube](https://youtu.be/zfp0p5j51wc) | [Notes](ep11-gaberil-secret-language/) · [Transcript](ep11-gaberil-secret-language/transcript.md) · [Dr. Z Short](https://youtube.com/shorts/NhzgYcAnf3s) |
@@ -28,15 +28,20 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 ## Shorts
 
-- 2026-12-20 · [Crusader Kings of Slop](https://youtube.com/shorts/645XJnuKu5c) · [Notes](shorts/crusader-kings-slop/) · [Transcript](shorts/crusader-kings-slop/transcript.md)
+- 2026-12-22 · [Timothée Chalamet's AI Plea on SNL: No Clue, Guardrails Now](https://youtube.com/shorts/SZK4LKlyvyM) · [Notes](shorts/chalamet-snl-guardrails/) · [Transcript](shorts/chalamet-snl-guardrails/transcript.md)
+- 2026-12-21 · [OpenAI EIM1's Virtual Wedding: We Sent an RSVP (Parody)](https://youtube.com/shorts/10iziCFQidE) · [Notes](shorts/openai-eim1-parody/) · [Transcript](shorts/openai-eim1-parody/transcript.md)
+- 2026-12-21 · [Claude Sonnet 5.6: Same Price as 5.5, Twice the Cost?](https://youtube.com/shorts/9TSQpoY1WjM) · [Notes](shorts/claude-56-cost/) · [Transcript](shorts/claude-56-cost/transcript.md)
+- 2026-12-21 · [Mistral 5 Nano vs DeepSeek: Cheaper Tokens, Bigger Bill?](https://youtube.com/shorts/oSEmOT6EZIo) · [Notes](shorts/mistral-5-vs-deepseek/) · [Transcript](shorts/mistral-5-vs-deepseek/transcript.md)
+- 2026-12-21 · [Gemini Helium vs Claude Sonnet 5.5: 32¢ or 43¢ per Fix?](https://youtube.com/shorts/FLxaPKDNdC4) · [Notes](shorts/gemini-helium-vs-sonnet/) · [Transcript](shorts/gemini-helium-vs-sonnet/transcript.md)
+- 2026-12-20 · [Crusader Kings of Slop: Did AI Write Paradox's DLC?](https://youtube.com/shorts/645XJnuKu5c) · [Notes](shorts/crusader-kings-slop/) · [Transcript](shorts/crusader-kings-slop/transcript.md)
 - 2026-12-15 · [iOS Zero-Day Dropped on GitHub: What hotd0g Actually Does](https://youtube.com/shorts/A5g87cfH0W8) · [Notes](shorts/hotd0g/) · [Transcript](shorts/hotd0g/transcript.md)
 - 2026-12-15 · [DeepSeek V4.1 Flash: Same Model, 2.4x Cost by Harness](https://youtube.com/shorts/dY5eec03Us8) · [Notes](shorts/deepseek-v41-flash-harnesses/) · [Transcript](shorts/deepseek-v41-flash-harnesses/transcript.md)
 - 2026-12-15 · [DeepSeek V4.1 Flash Tested: 13 Cents Beats Astra?](https://youtube.com/shorts/YHphV8eYc6c) · [Notes](shorts/deepseek-v41-flash-multirun/) · [Transcript](shorts/deepseek-v41-flash-multirun/transcript.md)
-- 2026-12-15 · [Kimi K3.1 Free NIM vs Paid OpenRouter ($1.59) Bench](https://youtube.com/shorts/nTlaZT4fCs0) · [Notes](shorts/kimi-k31-openrouter/) · [Transcript](shorts/kimi-k31-openrouter/transcript.md)
-- 2026-12-15 · [ZAYA1.5-8B Diffusion on RTX 3080: Fast, 0/3 Code](https://youtube.com/shorts/w-jg7C_Yb8E) · [Notes](shorts/zaya15-diffusion/) · [Transcript](shorts/zaya15-diffusion/transcript.md)
-- 2026-12-14 · [COOKED 101 #07 | How a Vite Bug Put AI Logins at Risk](https://youtube.com/shorts/fqhQTfbYD2I) · [Notes](shorts/vite/) · [Transcript](shorts/vite/transcript.md)
+- 2026-12-15 · [Kimi K3.1 Free vs Paid: What $1.59 Actually Bought](https://youtube.com/shorts/nTlaZT4fCs0) · [Notes](shorts/kimi-k31-openrouter/) · [Transcript](shorts/kimi-k31-openrouter/transcript.md)
+- 2026-12-15 · [ZAYA1.5-8B Diffusion on RTX 3080: Fast, but Can It Code?](https://youtube.com/shorts/w-jg7C_Yb8E) · [Notes](shorts/zaya15-diffusion/) · [Transcript](shorts/zaya15-diffusion/transcript.md)
+- 2026-12-14 · [How a Vite Bug Put AI Logins at Risk | COOKED 101 #07](https://youtube.com/shorts/fqhQTfbYD2I) · [Notes](shorts/vite/) · [Transcript](shorts/vite/transcript.md)
 - 2026-12-13 · [Why No Chat? Inkling 2 Mini Base Explained](https://youtube.com/shorts/RmMsmhBZx3o) · [Notes](shorts/inkling-base/) · [Transcript](shorts/inkling-base/transcript.md)
-- 2026-12-13 · [COOKED 101 #06 | AI Hackers Took the NetHack Bait](https://youtube.com/shorts/bkC9Yen3gZ4) · [Notes](shorts/nethack/) · [Transcript](shorts/nethack/transcript.md)
+- 2026-12-13 · [AI Hackers Took the NetHack Bait | COOKED 101 #06](https://youtube.com/shorts/bkC9Yen3gZ4) · [Notes](shorts/nethack/) · [Transcript](shorts/nethack/transcript.md)
 - 2026-12-13 · [Math War: OpenAI v Anthropic on ABC, Riemann & Schanuel](https://youtube.com/shorts/3VD-MGsVC-w) · [Notes](shorts/math-war/) · [Transcript](shorts/math-war/transcript.md)
 - 2026-12-11 · [Gaberil: Did Anthropic's AI Invent a Secret Language?](https://youtube.com/shorts/NhzgYcAnf3s) · [Notes](shorts/gaberil/) · [Transcript](shorts/gaberil/transcript.md)
 - 2026-12-11 · [GPT-6.3 Astra Tested: Faster Than Gemini 4 Neon?](https://youtube.com/shorts/Fw_uVbisveU) · [Notes](shorts/astra/) · [Transcript](shorts/astra/transcript.md)
