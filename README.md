@@ -9,6 +9,7 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 | Published | Episode | Watch | Resources |
 |---|---|---|---|
+| 2026-12-25 | EP18: Did OpenAI Solve BSD? Weak Rank vs. Full Formula | [YouTube](https://youtu.be/nTGqxtSpgEo) | [Notes](ep18-openai-bsd/) · [Transcript](ep18-openai-bsd/transcript.md) |
 | 2026-12-20 | EP16: AI Hacking Swarms & ARTEX: Did They Break the Internet? | [YouTube](https://youtu.be/p_zonhPw898) | [Notes](ep16-ai-hacking-swarms/) · [Transcript](ep16-ai-hacking-swarms/transcript.md) |
 | 2026-12-15 | EP15: The Lean Proof Passed. Did It Prove the Right Thing? | [YouTube](https://youtu.be/bo6JNsaiQ_k) | [Notes](ep15-lean-proof-passed/) · [Transcript](ep15-lean-proof-passed/transcript.md) |
 | 2026-12-15 | EP14: Did AI Break Encryption? What the NSA & Labs Actually Said | [YouTube](https://youtu.be/zkcCryW6-HE) | [Notes](ep14-ai-and-encryption/) · [Transcript](ep14-ai-and-encryption/transcript.md) |
