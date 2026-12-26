@@ -1,193 +1,265 @@
-# EP18 Transcript: Did OpenAI Solve BSD? Weak Rank vs. Full Formula
+# EP18 Transcript: OpenAI's BSD Proof, Explained: The $1M Math Problem
 
-Video: https://youtu.be/nTGqxtSpgEo
+Video: https://youtu.be/x8u-UQH62sI
 
 Generated from the timed caption track (`SRT`); speaker timestamps are the caption start of each speaker turn, floored to whole seconds.
 
-## [00:00] Headline vs. OpenAI's Papers
+## [00:00] The 1,000-Year-Old Question BSD Settles
 
-**[00:00] Os Capitis IX:** Scientific American just ran "OpenAI just solved another million-dollar math problem." The problem? The Birch and Swinnerton-Dyer conjecture, BSD! On December 20, 2026, OpenAI dropped four papers with Lean files for checking proofs.
+**[00:00] Os Capitis IX:** Oi, wall box, can a right-angled triangle with tidy fraction sides have an area of exactly five?
 
-**[00:17] Adept Ferrum Vox:** Show me the receipts, Nine. OpenAI's own warning and Clay's prize listing.
+**[00:07] Cogitator Primus:** Three halves, twenty thirds, forty-one sixths.
 
-**[00:23] Os Capitis IX:** Even Sam Altman shared the paper.
+**[00:11] Os Capitis IX:** And an area of one?
 
-**[00:26] Adept Ferrum Vox:** Check the README. OpenAI calls these "raw research data, rather than polished academic papers," and warns unformalized results could have issues.
+**[00:14] Cogitator Primus:** Never, and Fermat proved it nearly four hundred years ago.
 
-**[00:39] Os Capitis IX:** Hang on. The pull-request author wrote, "I did not run Lean or Comparator locally."
+**[00:18] Os Capitis IX:** I'll make it harder. How about a hundred and fifty-seven?
 
-**[00:45] Adept Ferrum Vox:** Scientific American's own body admits the proof leaves the full formula incomplete. Those two paragraphs read like strangers.
+**[00:23] Cogitator Primus:** There is one, but I'd sit down first.
 
-**[00:56] Os Capitis IX:** Raw homework on GitHub, and no signed cheque?
+**[00:25] Os Capitis IX:** That's not a triangle, that's a phone bill!
 
-**[01:00] Adept Ferrum Vox:** Right. The Clay Mathematics Institute lists BSD under "Active problems," not "Solved."
+**[00:29] Adept Ferrum Vox:** Arabic manuscripts were listing these areas a thousand years ago. Nobody since has had a proven test that settles every whole number. In a paper dated December 19, OpenAI says there's one now.
 
-**[01:08] Cogitator Primus:** Do stop sulking, tin skull.
+**[00:46] Os Capitis IX:** It comes free with the big one. Scientific American ran "OpenAI just solved another million-dollar math problem."
 
-**[01:11] Os Capitis IX:** Oh brilliant, Primus woke up, the brass wall box.
+**[00:53] Adept Ferrum Vox:** That's the Birch and Swinnerton-Dyer conjecture. The triangle's only the small print.
 
-**[01:14] Cogitator Primus:** Clay's cheque book is one matter, while whether the proof stands is another.
+**[01:00] Os Capitis IX:** And who walked off with the million?
 
-**[01:19] Adept Ferrum Vox:** Primus is right, so we're opening the math.
+**[01:02] Adept Ferrum Vox:** Nobody has yet.
 
-**[01:23] Os Capitis IX:** Light up your glass, your majesty.
+**[01:04] Cogitator Primus:** He hasn't asked what it says, you'll notice. He never asks what it says.
 
-## [01:26] The 1960s Elliptic Curve Clue
+**[01:09] Os Capitis IX:** Fine, light up your glass, your majesty. What does it actually say?
 
-**[01:29] Cogitator Primus:** First, the plain question. Does a curve have finitely many neat fractions, or infinitely many? Take y squared equals x cubed minus x. Beyond finite torsion, rank counts independent generators of infinite order.
+## [01:14] Points Make Points: What Rank Counts
 
-**[01:45] Os Capitis IX:** Rank zero runs out of neat fractions, while higher rank mints fresh ones forever.
+**[01:18] Cogitator Primus:** Take your triangle of area five. Its sides are fractions, so I can trade it for a point on this curve, and both of that point's coordinates are fractions too. The trade works both ways.
 
-**[01:51] Adept Ferrum Vox:** Near enough.
+**[01:30] Os Capitis IX:** So find me the point, and you've found me the triangle.
 
-**[01:52] Cogitator Primus:** On a 1960s Cambridge computer, Bryan Birch and Peter Swinnerton-Dyer counted solutions modulo primes. At each good prime, divide the point count by that prime and multiply those ratios together. They conjectured the product grows like a constant times log x raised to the rank.
+**[01:34] Cogitator Primus:** It's an elliptic curve, and it has one party trick. Draw a line through two fraction points and it must strike the curve at a third. Flip that over, and you've a new point to use again.
 
-**[02:13] Adept Ferrum Vox:** Those prime counts also supply the factors of the Hasse-Weil L-function, and modularity lets us continue it to s equals one.
+**[01:46] Os Capitis IX:** Points make points make points. It's a pyramid scheme with better graphics.
 
-**[02:23] Cogitator Primus:** The order of vanishing there is the analytic rank. BSD predicts that it equals the algebraic rank.
+**[01:50] Cogitator Primus:** It's a perfectly respectable group.
 
-**[02:31] Os Capitis IX:** Who got closest before December 2026?
+**[01:53] Os Capitis IX:** Does it ever run dry, or do they just keep coming?
 
-**[02:34] Adept Ferrum Vox:** Earlier milestones settled analytic rank zero and one, combining Gross-Zagier, Kolyvagin, and modularity.
+**[01:56] Cogitator Primus:** On some curves you get a handful and then nothing new, and that's rank zero. At rank one they run on forever in one independent direction. At rank two there are two directions, and at rank three there are three.
 
-**[02:44] Os Capitis IX:** Show us those three test curves.
+**[02:11] Os Capitis IX:** Rank's the number of ways out, then.
 
-**[02:46] Adept Ferrum Vox:** Same good-prime counts on the isogenous curve, so we can just use Cremona 32a1.
+**[02:13] Adept Ferrum Vox:** Near enough.
 
-**[02:53] Cogitator Primus:** Same counts, different curves. Y squared equals x cubed minus x is LMFDB 32.a3, Cremona 32a2, whereas Cremona 32a1 is isogenous 32.a4, y squared equals x cubed plus 4x.
+**[02:14] Os Capitis IX:** What's the most ways out anybody's ever found?
 
-**[03:12] Adept Ferrum Vox:** The label was wrong. You do enjoy a correction, Primus.
+**[02:17] Adept Ferrum Vox:** At least thirty-two, on a curve announced in October. Nobody knows if there's a ceiling.
 
-**[03:18] Cogitator Primus:** These are three examples, not a general rank test. Through prime 97, rank zero sits at 1.6492, rank one hits 30.5726, while rank two reaches 151.4326.
+**[02:25] Os Capitis IX:** Right, I've got a curve here, no idea where it's been. How do you get its rank?
 
-**[03:37] Os Capitis IX:** Look at that jump! The higher ranks shoot up.
+**[02:30] Cogitator Primus:** I go hunting for points. If I've found two directions, there may be a third further out, or I may be hunting until the sun dies. No method was guaranteed to tell me when to stop.
 
-**[03:41] Adept Ferrum Vox:** In these examples. Those finite prime counts hint at whether the curve has infinitely many rational points.
+**[02:43] Adept Ferrum Vox:** That was the wall, and around 1960 two men in Cambridge walked round it.
 
-## [03:51] Modular Clocks & Hasse's Bound
+## [02:51] Count on a Clock
 
-**[03:54] Os Capitis IX:** Those prime clocks? I've animated them! I generated a glowing neon math grid in an eight-second Google Flow clip to save us coding time.
+**[02:55] Cogitator Primus:** Bryan Birch and Peter Swinnerton-Dyer had a university computer and one impertinent idea. Stop looking for fractions, and count something easier.
 
-**[04:03] Adept Ferrum Vox:** Let's check those against Hasse's bound.
+**[03:06] Os Capitis IX:** Easier how?
 
-**[04:06] Os Capitis IX:** How wrong can glowing numbers be?
+**[03:08] Cogitator Primus:** Wrap the curve onto a clock with five hours, so only remainders survive. There are just twenty-five pairs to try. Seven of them work, and one more at infinity makes eight.
 
-**[04:08] Cogitator Primus:** Back to y squared equals x cubed minus x. Wrap both coordinates onto a p-by-p clock, count the solutions, then add the point at infinity.
+**[03:21] Os Capitis IX:** A clock with five hours.
 
-**[04:20] Adept Ferrum Vox:** Hasse puts that count within twice the square root of p around p plus one.
+**[03:23] Cogitator Primus:** Then one with seven hours, then eleven, then prime after prime until the poor machine begs for mercy.
 
-**[04:27] Os Capitis IX:** Count the grid, add infinity, stay inside the limits?
+**[03:30] Adept Ferrum Vox:** The counts can't wander off, either. Hasse proved each one stays near the number of hours, and he said exactly how near.
 
-**[04:31] Adept Ferrum Vox:** That's it.
+**[03:39] Os Capitis IX:** I had an AI video tool animate that bit for us, to save you the bother, and it looked gorgeous.
 
-**[04:31] Cogitator Primus:** At prime 5 the real count is 8 with 10 the maximum. At 7 it is 8 with 13 the maximum, and at 13 it is 8 with 21 the maximum.
+**[03:47] Cogitator Primus:** On the thirteen-hour clock it counted thirty, and the limit is twenty-one.
 
-**[04:44] Os Capitis IX:** Roll it. I'm keeping that animation budget.
+**[03:52] Os Capitis IX:** It was very confident about it.
 
-**[04:47] Cogitator Primus:** Prime 5 flashes 12 past 10, while prime 7 prints 17 past 13. At 11 it flashes 24 outside 6 to 18, while prime 13 boasts 30 past 21.
+**[03:54] Adept Ferrum Vox:** They usually are.
 
-**[05:02] Os Capitis IX:** Scrap it, there goes my shortcut!
+**[03:56] Cogitator Primus:** Now divide each count by its prime, and multiply the lot together. At rank zero the total wobbles and goes nowhere. At rank one it climbs, at rank two it climbs faster, and at rank three faster still.
 
-**[05:06] Adept Ferrum Vox:** We're only testing this clip, Nine. Serene confidence in impossible arithmetic.
+**[04:11] Os Capitis IX:** How much faster are we talking?
 
-**[05:13] Cogitator Primus:** Real prime counts stay inside Hasse's limits and feed the L-function's Euler product.
+**[04:13] Cogitator Primus:** On the right axes, the slope is roughly the rank.
 
-**[05:20] Os Capitis IX:** Alright, draw the diagrams with code.
+**[04:17] Os Capitis IX:** Hang on, it never found a single fraction. It counted leftovers on clocks, and out fell the number of ways out?
 
-## [05:25] Weak vs. Full BSD & Lean Scope
+**[04:25] Cogitator Primus:** The thinking goes that every fraction point leaves a footprint on every clock. The more directions there are, the more footprints, and the more crowded the clocks.
 
-**[05:28] Adept Ferrum Vox:** Those counts were the clue. Now back to the million-dollar question, separating OpenAI's reported result over the rationals from Clay's wording and Lean's scope.
+**[04:36] Adept Ferrum Vox:** It mostly held on the curves they tried, which makes it a pattern. A pattern isn't a proof, Nine.
 
-**[05:43] Os Capitis IX:** "Weak BSD" sounds like moving the goalposts! Their README admits "The rank equality leaves the leading coefficient undetermined in general." Did they dodge the prize?
+## [04:46] What the BSD Conjecture Says
 
-**[05:54] Cogitator Primus:** Over the rationals, OpenAI's December 19 preprint reports weak BSD, where algebraic rank equals the order of the zero at s equals one. The general leading coefficient stays undetermined, whereas over global function fields OpenAI reports the full formula.
+**[04:49] Cogitator Primus:** Now pack every one of those counts into a single function, the L-function, and walk along it to the point one.
 
-**[06:12] Os Capitis IX:** Doesn't dropping that leading coefficient fail Clay's spec?
+**[04:57] Os Capitis IX:** Why's he gone all quiet?
 
-**[06:15] Adept Ferrum Vox:** Check Andrew Wiles's official Clay PDF, page 2. Wiles states rank equality as the Millennium Prize Problem, putting the refined formula with periods, regulator, Tamagawa numbers, torsion, and Sha in Remark 1.
+**[04:59] Adept Ferrum Vox:** It's his favourite part.
 
-**[06:34] Os Capitis IX:** Does OpenAI's formal statement ask the same question?
+**[05:02] Cogitator Primus:** At rank zero the function misses the floor. At rank one it touches down. At rank two it lands flatter, and at rank three it lands flatter still.
 
-**[06:38] Cogitator Primus:** MIT's Andrew Sutherland compared OpenAI's 61-line BSD.lean with Google DeepMind's FormalConjectures. They removed strong BSD, API lemmas, and attributes while copying in one definition, so the theorem text matches word-for-word and unfolds directly to pure Mathlib definitions.
+**[05:14] Os Capitis IX:** The more ways out, the softer the landing.
 
-**[06:59] Os Capitis IX:** So their result targets Clay's question, leaving the extra formula?
+**[05:16] Cogitator Primus:** That's the conjecture, and it says the number of directions equals the flatness of the landing. One side is about fractions and the other's about remainders. They've no business agreeing, and they do, every time anyone's looked.
 
-**[07:03] Adept Ferrum Vox:** Over the rationals, yes. Surprisingly civil, Nine.
+**[05:32] Adept Ferrum Vox:** In 2000 the Clay Mathematics Institute put a million dollars on it. Mathematicians had a proof wherever the landing counts zero or one. Past that they had single curves, and no general method.
 
-**[07:07] Os Capitis IX:** Hang on. Two headline results stayed outside Lean.
+**[05:49] Os Capitis IX:** What goes wrong at two?
 
-**[07:11] Cogitator Primus:** Correct. Lean covers the elliptic-curve Riemann hypothesis at real part one, not the classical zeta hypothesis, while higher symmetric powers stay paper-only.
+**[05:50] Cogitator Primus:** The best tool builds one point, and it only works when the landing counts one. At two it still hands you a point, but that point just goes round in circles.
 
-**[07:22] Adept Ferrum Vox:** What about the Tate conjecture?
+**[06:00] Os Capitis IX:** I've had performance reviews like that.
 
-**[07:25] Cogitator Primus:** This Lean release covers Tate for divisors through dimension two over finite fields, whereas the arbitrary-dimension claim over finitely generated fields of positive characteristic stays on paper.
+**[06:04] Adept Ferrum Vox:** I wrote one of them.
 
-**[07:38] Os Capitis IX:** The goalposts stayed put, then. Who checked the proof?
+## [06:06] Weak vs. Strong BSD
 
-## [07:43] Inside the Proof & 48 MIT Checks
+**[06:10] Os Capitis IX:** Then OpenAI turns up with a proof of "weak" BSD. If I'm handing over a million dollars, I want the strong one.
 
-**[07:45] Cogitator Primus:** First OpenAI's account, then the checks. To show two counts match, prove each cannot outrun the other. OpenAI's paper argues algebraic rank is at most analytic rank, then the reverse, without assuming Sha is finite.
+**[06:18] Cogitator Primus:** Zoom in on the landing. Up close, every one of these functions looks like a number times a power. The power says how flat it lands, and the number in front says how steep.
 
-**[08:02] Os Capitis IX:** How do both directions work?
+**[06:31] Os Capitis IX:** Right, flat's one thing and steep's another.
 
-**[08:04] Cogitator Primus:** Part One starts from m independent rational points modulo torsion. Comparing global restrictions against local prime-power congruences yields 2m at most m plus Q to leading order, and averaging Q tends to analytic rank, bounding independent points.
+**[06:34] Cogitator Primus:** The weak version predicts the power, and the strong one predicts the number as well.
 
-**[08:25] Adept Ferrum Vox:** How does Part Two build points back?
+**[06:39] Os Capitis IX:** And what does it predict that from, tea leaves?
 
-**[08:29] Cogitator Primus:** Start with analytic rank r. Synthetic intersection theory moves information from different primes into a common space of sections, extracts r orthogonal directions, and forces r independent rational points. That is the reverse inequality.
+**[06:43] Cogitator Primus:** From five pieces of the curve. The size of its loops. The spacing of its points. A correction at a few awkward primes. The points that only go round in circles. And a ghost.
 
-**[08:46] Os Capitis IX:** Points force vanishing, and vanishing forces points?
+**[06:57] Os Capitis IX:** Sorry, did you say a ghost?
 
-**[08:50] Adept Ferrum Vox:** Independent rational points, yes.
+**[07:00] Cogitator Primus:** Some equations can be solved on every clock there is, and in decimals, and still have no solution in fractions. The last piece keeps track of the ones that haunt this curve, and it's called Sha.
 
-**[08:53] Os Capitis IX:** Then who checked it? Startup Fortune on December 20 reported an 896-page main paper and about 23,600 Lean files, "but no reported proof-checker run."
+**[07:13] Os Capitis IX:** I don't like the sound of Sha.
 
-**[09:05] Adept Ferrum Vox:** Andrew Sutherland's MIT report says all 48 checks passed across six challenges, and we're citing his report rather than replaying it ourselves. Startup Fortune gives no timezone, so I'm not guessing which report came first.
+**[07:16] Adept Ferrum Vox:** Take a curve of rank two. The remainders say the number in front is nought point seven five nine three. The five pieces say the same, to twenty decimal places, so long as nothing's haunting it.
 
-**[09:23] Os Capitis IX:** Forty-eight separate proof checkers?
+**[07:31] Os Capitis IX:** Then that one's proved as well, surely!
 
-**[09:25] Adept Ferrum Vox:** No. Eight checks per challenge across six challenges, meaning six exports plus 42 acceptance runs. They ran on fresh machines cut off from the network, compiling Mathlib from source without a cache.
+**[07:34] Adept Ferrum Vox:** That's one curve being well behaved. OpenAI's own page says that number is "undetermined in general."
 
-**[09:43] Cogitator Primus:** That spans 2,937,788 lines under three standard axioms. Jack McCarthy built all 19,775 modules using cached Mathlib, while Tokuhiro Eto's AI-assisted Hexagon note reports Lean derives an internal Riemann hypothesis instead of December 11's proof.
+**[07:42] Cogitator Primus:** They do report the full formula at rank zero and one, and over function fields, which is another country.
 
-**[10:08] Os Capitis IX:** On December 21, Quanta quoted Duke's Samit Dasgupta calling arithmetic tensor geometry "theory-building at the highest level" and Bartosz Naskręcki calling it "extremely novel," while William Stein called it "utterly different" after reading the intro over dinner.
+**[07:50] Os Capitis IX:** So they ducked the hard bit and hoped nobody would check the label!
 
-**[10:24] Cogitator Primus:** Refreshing candour from a human.
+**[07:55] Cogitator Primus:** Then check the prize as well. Andrew Wiles wrote the official problem, and the power is the conjecture. The number in front is a remark underneath.
 
-**[10:27] Adept Ferrum Vox:** Dasgupta doesn't claim to understand it, and Quanta notes experts haven't unpacked it. On MathOverflow, Darij Grinberg warned a compiled proof doesn't guarantee a coherent theory.
+**[08:04] Adept Ferrum Vox:** The weak one is the million-dollar one.
 
-**[10:43] Os Capitis IX:** Does the NSA's December 2 release even mention BSD?
+**[08:08] Os Capitis IX:** Who names these things?
 
-**[10:48] Adept Ferrum Vox:** Scientific American states BSD has no immediate known implications for cryptography because mathematicians already assumed it. The NSA's December 2 release names neither BSD nor elliptic curves. Stick to what the sources actually say.
+## [08:12] How the Proof Works: Two Arguments That Meet
 
-## [11:09] Kernels, Custom Defs & Clay Rules
+**[08:15] Adept Ferrum Vox:** The paper runs to eight hundred and ninety-six pages. Give us the shape of it.
 
-**[11:12] Os Capitis IX:** Forty-eight green checks. What's Clay still waiting for?
+**[08:22] Cogitator Primus:** To prove two counts equal, show that neither can outrun the other. Start with the points. Each independent direction forces the landing one degree flatter, so the directions can't outnumber the flatness.
 
-**[11:15] Cogitator Primus:** A green kernel is not understanding. The BSD statement matches DeepMind's existing theorem text, whereas for the function-field and Tate-divisor results, OpenAI supplied custom definitions requiring human review for meaning.
+**[08:36] Os Capitis IX:** That's one way round, and what about the other?
 
-**[11:32] Adept Ferrum Vox:** A kernel checks derivations under supplied definitions and permitted axioms without saying what theorems state. Comparator checks that statements and constants match, yet neither proves foundational consistency, and humans still check whether custom definitions match standard mathematics.
+**[08:39] Cogitator Primus:** The other is the brave one. Start with nothing but the landing. Each degree of flatness gives up a direction, before anyone's found a single point. Follow each direction out, and there's a fraction point waiting for you.
 
-**[11:54] Os Capitis IX:** Sutherland even includes a proof explorer.
+**[08:53] Os Capitis IX:** It pulls points out of a landing like rabbits out of a hat.
 
-**[11:58] Cogitator Primus:** He labels it "a reading aid, not part of the verification."
+**[08:57] Adept Ferrum Vox:** Past rank one, no general method had ever managed it.
 
-**[12:03] Os Capitis IX:** The kernel checks every gear, yet humans verify whether the watch tells real time.
+**[09:02] Os Capitis IX:** Go on, what's the trick?
 
-**[12:08] Adept Ferrum Vox:** On December 24, Sutherland reran all forty-eight checks, and all passed, while DeepMind's FormalConjectures issue stays open. Clay moved BSD from "Unsolved" to "Active problems," but takes no direct submissions. Before considering $1 million, it requires qualifying publication, at least two years elapsed since publication, and general acceptance.
+**[09:05] Cogitator Primus:** You must make a great many primes behave at once. For that, OpenAI's system built itself a new ruler.
 
-**[12:38] Os Capitis IX:** Then they pay?
+## [09:13] What the Heck Is Arithmetic Tensor Geometry?
 
-**[12:39] Adept Ferrum Vox:** Then they consider it. Clay still evaluates completeness and decides the award.
+**[09:16] Os Capitis IX:** It's called arithmetic tensor geometry. A mathematician asked the internet about it, and I'm reading out the title, "What the heck is arithmetic tensor geometry?"
 
-**[12:47] Os Capitis IX:** But Clay's own president called those rules pre-AI!
+**[09:26] Adept Ferrum Vox:** That's a fair question. The term's a few weeks old, and an AI coined it.
 
-**[12:50] Adept Ferrum Vox:** On December 2, 2026, CMI President Martin Bridson told BBC News, "The rules of the prize were drawn up in a pre-AI era," adding "We haven't decided." They've automated the writing. How considerate of them to leave the reading to the scientists.
+**[09:33] Cogitator Primus:** Start with a grid of whole numbers. It has five rows, and you need all five. Now keep only odd and even. Two of the rows can be built from the others, so at the prime two, this grid loses two rows.
 
-**[13:12] Cogitator Primus:** No gap or completed human refereeing is public yet, and MathOverflow's Timothy Chow warned against instant verdicts. In Scientific American, Sutherland called BSD "the guiding light of my career" and full BSD "just too beautiful not to be true."
+**[09:48] Os Capitis IX:** And at prime three?
 
-**[13:33] Os Capitis IX:** Fine, no cheque tonight. Millions of lines of Lean, and who's reading that lot over dinner?
+**[09:49] Cogitator Primus:** It loses one row, then one more at five and one at thirteen. But every loss has to be paid for, and all the primes draw on the same purse. Small numbers carry a small purse.
 
-**[13:43] Os Capitis IX:** We run the code, knock out the hype.
+**[10:02] Os Capitis IX:** You can't cheat at every prime at once.
 
-**[13:46] Adept Ferrum Vox:** That's the path of the Machine Spirit.
+**[10:05] Cogitator Primus:** That's annoyingly good.
+
+**[10:07] Adept Ferrum Vox:** For a grid, that's textbook. The trouble starts when the grid grows a third side.
+
+**[10:13] Cogitator Primus:** For blocks, the textbook tool is gone. OpenAI's answer is to pin each side of the block to a point on a page, and measure. If two points share one bit, the price is the distance between them.
+
+**[10:28] Os Capitis IX:** And if three points share it, that's two distances.
+
+**[10:32] Cogitator Primus:** It's half the way round the triangle. That makes one and a half, and not two.
+
+**[10:38] Adept Ferrum Vox:** With that ruler, the purse comes back. Work out what each prime takes on average, then add the lot up. The size of the numbers has to cover that, however many sides you've got.
+
+**[10:51] Os Capitis IX:** Lovely, and where does it touch BSD?
+
+**[10:54] Cogitator Primus:** It lets one construction meet conditions at a great many primes at once. It also stands behind the Riemann hypothesis for number fields, which the paper leans on.
+
+**[11:05] Os Capitis IX:** And does anybody know why it works that well?
+
+**[11:07] Adept Ferrum Vox:** The mathematician with the clearest explanation I've read calls that "the biggest thing I don't understand."
+
+**[11:15] Os Capitis IX:** He's supposed to be the expert!
+
+**[11:18] Adept Ferrum Vox:** That's what one sounds like.
+
+## [11:21] Is It Proved? Checked Is Not Understood
+
+**[11:24] Os Capitis IX:** If nobody gets it, then who on Mars checked it?
+
+**[11:27] Adept Ferrum Vox:** Andrew Sutherland at MIT set machines on it, and on five related results. He ran forty-eight checks on December 20, on computers cut off from the network, and ran the lot again on the 24th. Every one passed.
+
+**[11:46] Os Capitis IX:** There we go then, pay the robot.
+
+**[11:49] Cogitator Primus:** A checker confirms that each step follows from the last. There are over two million lines, and they follow. It can't tell you whether you asked the right question.
+
+**[11:59] Adept Ferrum Vox:** For that, you need people. In this case Google DeepMind had already written the question down, and Sutherland found that OpenAI's theorem uses the same words.
+
+**[12:13] Os Capitis IX:** So the question's right, the steps are right, and it's still not finished?
+
+**[12:17] Adept Ferrum Vox:** It's been checked, but it hasn't been understood. Quanta wrote on the 21st that experts hadn't yet had time to take the proof apart.
+
+**[12:27] Cogitator Primus:** Clay moved it from "unsolved" to "active" on December 23. The rules want publication, then two years, then general acceptance, and only then will Clay consider the money.
+
+**[12:40] Os Capitis IX:** Their own president says those rules are from before AI!
+
+**[12:45] Adept Ferrum Vox:** He did, and three weeks later Clay wrote that the principles behind them "remain valid." The understanding comes first, and the cheque comes second.
+
+## [12:58] Two Eggs
+
+**[13:02] Os Capitis IX:** Fine, so there's no cheque. What do I get out of it tonight?
+
+**[13:06] Cogitator Primus:** You get your triangle, so choose a number.
+
+**[13:10] Os Capitis IX:** Forty-one, and don't ask me why.
+
+**[13:12] Cogitator Primus:** Take this egg, and count the points on its shell where all three coordinates are whole numbers. There are thirty-two. Now take a flatter egg, and there are sixteen. If the first is exactly twice the second, your triangle exists.
+
+**[13:28] Os Capitis IX:** It's twice, so it exists! Where is it?
+
+**[13:31] Cogitator Primus:** The eggs don't say where. They only promise it's out there.
+
+**[13:36] Adept Ferrum Vox:** Jerrold Tunnell published that test in 1983. He could prove every "no," but every "yes" leaned on Birch and Swinnerton-Dyer. If OpenAI's proof stands, it can stop leaning.
+
+**[13:51] Os Capitis IX:** Now do a hundred and fifty-seven.
+
+**[13:53] Cogitator Primus:** The first egg has no points at all, and nor does the second. Twice nothing is nothing.
+
+**[13:59] Os Capitis IX:** So that's how you knew about the phone bill.
+
+**[14:02] Cogitator Primus:** I knew it was owed before I'd seen the total.
+
+**[14:06] Os Capitis IX:** Well, I'm not splitting it. We run the code, knock out the hype.
+
+**[14:17] Adept Ferrum Vox:** That's the path of the Machine Spirit.

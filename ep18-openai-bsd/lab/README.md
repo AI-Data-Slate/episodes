@@ -1,0 +1,20 @@
+# EP18 lab: the numbers behind the pictures
+
+Three small programs recompute what the episode shows. The first needs only Python, the other two use [PARI](https://pari.math.u-bordeaux.fr/) through `cypari`.
+
+```bash
+cd ep18-openai-bsd/lab
+
+# triangles, eggs and the grid
+python3 exact.py
+
+# both sides of the strong formula
+uv run --with cypari python formula.py
+
+# the function around s = 1
+uv run --with cypari python landing.py
+```
+
+Each program writes its results to the `.json` file of the same name. Those files are here too, and the pictures were drawn from them.
+
+None of this checks OpenAI's proof. It checks that our pictures are right. The machine checks of the proof are [Andrew Sutherland's](https://math.mit.edu/~drew/openai-bsd/).
