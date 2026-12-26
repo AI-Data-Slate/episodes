@@ -260,6 +260,8 @@ Generated from the timed caption track (`SRT`); speaker timestamps are the capti
 
 **[14:02] Cogitator Primus:** I knew it was owed before I'd seen the total.
 
-**[14:06] Os Capitis IX:** Well, I'm not splitting it. We run the code, knock out the hype.
+**[14:06] Os Capitis IX:** Well, I'm not splitting it.
+
+**[14:13] Os Capitis IX:** We run the code, knock out the hype.
 
 **[14:17] Adept Ferrum Vox:** That's the path of the Machine Spirit.
