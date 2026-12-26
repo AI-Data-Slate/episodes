@@ -1,12 +1,15 @@
 # EP18 lab: the numbers behind the pictures
 
-Three small programs recompute the triangles, the two eggs, the grid that loses rows, the strong formula and the landing. The first needs only Python, the other two use [PARI](https://pari.math.u-bordeaux.fr/) through `cypari`.
+Four small programs recompute the triangles, the two eggs, the grid that loses rows, the climbing totals, the strong formula and the landing. The first needs only Python, the other three use [PARI](https://pari.math.u-bordeaux.fr/) through `cypari`.
 
 ```bash
 cd ep18-openai-bsd/lab
 
 # triangles, eggs and the grid
 python3 exact.py
+
+# the totals that climb with the rank, and their slopes
+uv run --with cypari==2.5.7 python climb.py
 
 # both sides of the strong formula
 uv run --with cypari==2.5.7 python formula.py
