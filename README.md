@@ -29,6 +29,10 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 ## Shorts
 
+- 2026-12-26 · [OpenAI's BSD Proof and a 1,000-Year-Old Puzzle](https://youtube.com/shorts/4h8E0eVenVU) · [Notes](shorts/bsd-two-eggs/) · [Transcript](shorts/bsd-two-eggs/transcript.md)
+- 2026-12-26 · [The 1960s Computer Behind the $1M BSD Conjecture](https://youtube.com/shorts/YRiKWSyfW3A) · [Notes](shorts/bsd-1960s-computer/) · [Transcript](shorts/bsd-1960s-computer/transcript.md)
+- 2026-12-26 · [OpenAI's BSD Proof: Weak or Strong?](https://youtube.com/shorts/Zw7E-7GtD2I) · [Notes](shorts/bsd-weak-or-strong/) · [Transcript](shorts/bsd-weak-or-strong/transcript.md)
+- 2026-12-26 · [OpenAI's Arithmetic Tensor Geometry, Explained](https://youtube.com/shorts/Kx6H-M0Etwg) · [Notes](shorts/bsd-tensor-geometry/) · [Transcript](shorts/bsd-tensor-geometry/transcript.md)
 - 2026-12-22 · [OpenAI EIM1 Agents Got Married. We Sent an RSVP.](https://youtube.com/shorts/xJ14JazbnyY) · [Notes](shorts/openai-eim1-parody/) · [Transcript](shorts/openai-eim1-parody/transcript.md)
 - 2026-12-22 · [Timothée Chalamet's AI Plea on SNL: No Clue, Guardrails Now](https://youtube.com/shorts/SZK4LKlyvyM) · [Notes](shorts/chalamet-snl-guardrails/) · [Transcript](shorts/chalamet-snl-guardrails/transcript.md)
 - 2026-12-21 · [Claude Sonnet 5.6: Same Price as 5.5, Twice the Cost?](https://youtube.com/shorts/9TSQpoY1WjM) · [Notes](shorts/claude-56-cost/) · [Transcript](shorts/claude-56-cost/transcript.md)
