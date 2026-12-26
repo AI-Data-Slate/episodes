@@ -15,6 +15,6 @@ uv run --with cypari python formula.py
 uv run --with cypari python landing.py
 ```
 
-Each program writes its results to the `.json` file of the same name. Those files are here too, and the pictures were drawn from them.
+Each program writes its results to the `.json` file of the same name. Those files are here too, and the pictures were drawn from them. A program stops with an error if a number from the episode does not come out, so running it is the test.
 
 None of this checks OpenAI's proof. It checks that our pictures are right. The machine checks of the proof are [Andrew Sutherland's](https://math.mit.edu/~drew/openai-bsd/).

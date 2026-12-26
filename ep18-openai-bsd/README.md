@@ -40,6 +40,12 @@ This new cut replaces our first BSD episode (December 25, 2026), which was misle
 
 Status on December 25, 2026: machine-checked, not yet refereed. Clay lists BSD as active, and nobody has been paid.
 
+Reading the transcript without the pictures? The voices leave out three conditions:
+
+- **Triangles and points:** the trade back to a triangle works for every fraction point on the curve except those with y = 0.
+- **The clocks:** the curve being counted is y² + y = x³ − x, called 37.a1, and not the one from the area-five triangle. Hasse's limit and the product of the counts are for primes where the curve does not break down. For this curve, that is every prime except 37.
+- **The two eggs:** this pair is for odd areas with no square factor. Take square factors out first: area 4 is the same question as area 1. Even areas have a pair of their own.
+
 ## Sources
 
 - OpenAI, BSD paper: https://raw.githubusercontent.com/openai/math/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/build/main.tex

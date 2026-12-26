@@ -3,7 +3,7 @@
 | A right triangle with fraction sides and area 5 | exact | 3/2, 20/3, 41/6: exact |
 | The one with area 157 (the "phone bill") | exact | a² + b² = c² and ab/2 = 157: exact |
 | Two eggs, area 41 | exact | 32 points and 16. Twice as many, so the triangle exists if weak BSD holds |
-| Two eggs, area 157 | exact | 0 points and 0. Twice nothing is nothing, so it exists too |
+| Two eggs, area 157 | exact | 0 points and 0. Twice nothing is nothing, so the test says yes here too, again if weak BSD holds. The exact sides above prove it without BSD |
 | The grid that loses rows | exact | Two rows at the prime 2, one each at 3, 5 and 13. 2 × 2 × 3 × 5 × 13 = 780, and the size of the numbers allows 326,995 |
 | Strong BSD at rank two (curve 389.a1) | formula | Both sides are 0.75931650028842677023, if Sha is trivial |
 | The same at rank 0, 1 and 3 (32.a3, 37.a1, 5077.a1) | formula | Both sides agree to 20 decimals, if Sha is trivial |
