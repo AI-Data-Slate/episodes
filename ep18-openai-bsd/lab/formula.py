@@ -1,15 +1,13 @@
 """Both sides of the strong BSD formula for four curves, and the curves behind the two-egg test. All from PARI.
-  uv run --with cypari python formula.py
+  uv run --with cypari==2.5.7 python formula.py
 
 "leading" is the first Taylor coefficient of L(E, s) at s = 1 that is not zero: the r-th derivative divided by r!."""
 import json
 from cypari import pari
+from check import HERE, need, settle
 pari.allocatemem(1024 * 1024 * 1024); pari("default(realprecision, 38)")
 C = {"32.a3": "[0,0,0,-1,0]", "37.a1": "[0,0,1,-1,0]", "389.a1": "[0,1,1,-2,0]", "5077.a1": "[0,0,1,-7,6]"}
 s = lambda x, n=22: str(pari(x))[:n]
-
-def need(ok, why):                                  # not an assert: python -O leaves those out
-    if not ok: raise ValueError(why)
 
 
 def leading(a):
@@ -32,9 +30,9 @@ for rank, (k, a) in enumerate(C.items()):
     need(int(pari("abs(lead-rhs)<10^-30")), f"{k}: the two sides differ before the 30th decimal")
     out[k] = {"rank": rank, "leading": s("lead"), "period": s("om"), "regulator": s("R"), "local": int(pari("tam")), "torsion": int(pari("T")),
               "right_side_without_sha": s("rhs"), "sha_from_the_formula": s("sha"), "generators": str(pari("P")), "conductor": int(pari("G[1]"))}
-yes = json.load(open("exact.json"))["passes"]                       # areas for which the eggs say that a triangle exists
+yes = json.loads((HERE / "exact.json").read_text())["passes"]          # areas for which the eggs say that a triangle exists
 for n in (1, 5, 6, 7, 41, 157):
     r = leading(f"[0,0,0,-{n * n},0]")
     need((r > 0) == (n in yes), f"area {n}: the eggs and the function disagree")
     out[f"congruent_{n}"] = {"analytic_rank": r, "leading": s("lead")}
-print(json.dumps(out, indent=1)); open("formula.json", "w").write(json.dumps(out, indent=1) + "\n")
+settle("formula.json", out, indent=1)

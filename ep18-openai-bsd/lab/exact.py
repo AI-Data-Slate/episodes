@@ -1,11 +1,10 @@
 """Exact checks behind the episode's pictures: right triangles with fraction sides, the two-egg test, the grid that loses rows. Standard library only."""
-import json, random
+import random
 from fractions import Fraction as F
 from itertools import product
-from math import gcd, isqrt, log, sqrt
+from math import isqrt, log, sqrt
+from check import need, settle
 
-def need(ok, why):                                  # not an assert: python -O leaves those out
-    if not ok: raise ValueError(why)
 out = {}
 # 1. right triangles with fraction sides: area n
 tri = {5: (F(3, 2), F(20, 3), F(41, 6)), 6: (F(3), F(4), F(5)), 7: (F(24, 5), F(35, 12), F(337, 60))}
@@ -80,4 +79,4 @@ spent = sum(k * log(p) for p, k in lost.items())
 out["table"] = {"rows": M, "det": d, "factors": f, "rows_lost": lost, "budget_log_hadamard": log(had), "log_det": log(abs(d)), "spent_log": spent, "hadamard": had}
 need(spent <= log(abs(d)) + 1e-9 <= log(had) + 1e-9, "the grid lost more rows than its numbers can pay for")
 need(lost == {2: 2, 3: 1, 5: 1, 13: 1} and int(had) == 326995, "not the grid in the episode")
-print(json.dumps(out, indent=1)); open("exact.json", "w").write(json.dumps(out, indent=1) + "\n")
+settle("exact.json", out, indent=1)
