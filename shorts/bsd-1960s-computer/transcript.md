@@ -4,6 +4,8 @@ Video: https://youtube.com/shorts/YRiKWSyfW3A
 
 Generated from the timed caption track (`SRT`); times are the caption start of each paragraph, floored to whole seconds.
 
+Editor's note: the climb from 01:00 is what the computer saw on example curves. "Is it proved?" at 01:25 asks about the landing: how flat the function is at its special point. That is what OpenAI says it has proved and what machines have checked. The climb is a separate claim, see [the notes](README.md).
+
 **[00:00] Cogitator Primus:** In the early 1960s, a Cambridge computer revealed a pattern that's now worth a million dollars. Do keep up. This is an elliptic curve.
 
 **[00:10] Cogitator Primus:** Draw a line through two points whose coordinates are fractions, and it strikes the curve at a third. Flip that over and you have a new point to use again, so points make points.

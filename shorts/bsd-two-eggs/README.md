@@ -2,7 +2,7 @@
 
 Video: https://youtube.com/shorts/4h8E0eVenVU
 
-BSD settles a 1,000-year-old puzzle: which areas can a right triangle with fraction sides have? Two eggs give the answer, even for 157.
+If OpenAI's BSD proof holds, it settles a 1,000-year-old puzzle: which areas can a right triangle with fraction sides have? Two eggs give the answer, even for 157.
 
 Published: 2026-12-26
 
@@ -10,7 +10,7 @@ Published: 2026-12-26
 
 ## Summary
 
-Jerrold Tunnell's test (1983): for an odd area with no square factor, count the whole-number points on two egg-shaped shells. If the first count is exactly twice the second, the triangle exists. Every "no" was proved in 1983. The general "yes" needs weak BSD, which OpenAI says is proved now.
+Jerrold Tunnell's test (1983): for an odd area with no square factor, count the whole-number points on two egg-shaped shells. If the first count is not exactly twice the second, there is no such triangle. Tunnell proved that. If it is exactly twice, the triangle exists as long as weak BSD is true, and OpenAI says that is proved now.
 
 Reading the transcript without the pictures? These details are only on screen:
 

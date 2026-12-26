@@ -4,6 +4,8 @@ Video: https://youtube.com/shorts/4h8E0eVenVU
 
 Generated from the timed caption track (`SRT`); times are the caption start of each paragraph, floored to whole seconds.
 
+Editor's note: at 00:34 and 00:56 the voice goes straight from twice as many points to a triangle that exists. That step needs weak BSD, as the voice says at 01:06, and OpenAI says weak BSD is proved now. The other step, from "not twice" to "no triangle", was proved in 1983.
+
 **[00:00] Cogitator Primus:** Can a right-angled triangle with fraction sides have an area of exactly five? It can. Three halves, twenty thirds, forty-one sixths.
 
 **[00:11] Cogitator Primus:** An area of one? Never, and Fermat proved it nearly four hundred years ago. So how do you tell which areas work? People have been making lists for a thousand years.

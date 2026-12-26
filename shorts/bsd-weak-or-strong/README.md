@@ -15,7 +15,7 @@ The curve is 389.a1, rank two. Both sides of the strong formula come to 0.759316
 Reading the transcript without the pictures? These details are only on screen:
 
 - **The curve:** y² + y = x³ + x² − 2x, called 389.a1.
-- **The five pieces:** loops 4.98042512, spacing 0.15246018, a correction of 1, one point that only goes round in circles (the one at infinity), and Sha = 1. Multiply them, but divide by the number of circling points squared, and you get 0.75931650. Sha = 1 means that there are no ghosts, and here it is assumed, not proved.
+- **The five pieces:** loops 4.98042512, spacing 0.15246018, a correction of 1, one point that only goes round in circles (the one at infinity), and Sha = 1. Multiply them with [all their digits](../../ep18-openai-bsd/lab/formula.json), divide by the number of circling points squared, and you get 0.75931650. Sha = 1 means that there are no ghosts, and here it is assumed, not proved.
 - **The ghostly equation:** 3x³ + 4y³ + 5z³ = 0, with x, y and z not all zero. It is Ernst Selmer's from 1951 and belongs to another curve.
 - **Open in general:** this is about curves over the fractions. There, OpenAI also reports the full formula at rank zero and one, and it reports it over function fields.
 
