@@ -9,6 +9,7 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 | Published | Episode | Watch | Resources |
 |---|---|---|---|
+| 2026-12-26 | EP19: Steam Workshop Malware: Does the Approval Queue Fix It? | [YouTube](https://youtu.be/XNs5vFKZmCY) | [Notes](ep19-steam-workshop-malware/) · [Transcript](ep19-steam-workshop-malware/transcript.md) |
 | 2026-12-25 | EP18: OpenAI's BSD Proof, Explained: The $1M Math Problem | [YouTube](https://youtu.be/x8u-UQH62sI) | [Notes](ep18-openai-bsd/) · [Transcript](ep18-openai-bsd/transcript.md) · [Lab](ep18-openai-bsd/lab/) |
 | 2026-12-20 | EP16: AI Hacking Swarms & ARTEX: Did They Break the Internet? | [YouTube](https://youtu.be/p_zonhPw898) | [Notes](ep16-ai-hacking-swarms/) · [Transcript](ep16-ai-hacking-swarms/transcript.md) |
 | 2026-12-15 | EP15: The Lean Proof Passed. Did It Prove the Right Thing? | [YouTube](https://youtu.be/bo6JNsaiQ_k) | [Notes](ep15-lean-proof-passed/) · [Transcript](ep15-lean-proof-passed/transcript.md) |
@@ -29,6 +30,8 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 ## Shorts
 
+- 2026-12-26 · [Can GPT-6.3 Astra Read Lips? (5/120 vs 109/120 w/ Tools)](https://youtube.com/shorts/sIgr6z3MELo) · [Notes](shorts/astra-lip-reading/) · [Transcript](shorts/astra-lip-reading/transcript.md)
+- 2026-12-26 · [Steam Workshop Malware: Subscribe Can Install a Program](https://youtube.com/shorts/J5xVvTGmrmo) · [Notes](shorts/steam-workshop-malware/) · [Transcript](shorts/steam-workshop-malware/transcript.md)
 - 2026-12-26 · [OpenAI's BSD Proof and a 1,000-Year-Old Puzzle](https://youtube.com/shorts/4h8E0eVenVU) · [Notes](shorts/bsd-two-eggs/) · [Transcript](shorts/bsd-two-eggs/transcript.md)
 - 2026-12-26 · [The 1960s Computer Behind the $1M BSD Conjecture](https://youtube.com/shorts/YRiKWSyfW3A) · [Notes](shorts/bsd-1960s-computer/) · [Transcript](shorts/bsd-1960s-computer/transcript.md)
 - 2026-12-26 · [OpenAI's BSD Proof: Weak or Strong?](https://youtube.com/shorts/Zw7E-7GtD2I) · [Notes](shorts/bsd-weak-or-strong/) · [Transcript](shorts/bsd-weak-or-strong/transcript.md)
