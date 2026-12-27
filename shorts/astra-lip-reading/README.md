@@ -6,7 +6,7 @@ Can GPT-6.3 Astra really read lips from silent video? We ran a two-arm lab test 
 
 Published: 2026-12-26
 
-[Timestamped transcript](transcript.md) · [All videos](../)
+[Timestamped transcript](transcript.md) · [All videos](../../)
 
 ## Chapters
 
