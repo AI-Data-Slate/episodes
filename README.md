@@ -30,6 +30,7 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 ## Shorts
 
+- 2026-12-29 · [Anthropic Hired Two Monsters to Run Claude's Safety](https://youtube.com/shorts/rhflUB4kvNk) · [Notes](shorts/anthropic-safety-team/) · [Transcript](shorts/anthropic-safety-team/transcript.md)
 - 2026-12-26 · [Can GPT-6.3 Astra Read Lips? (5/120 vs 109/120 w/ Tools)](https://youtube.com/shorts/sIgr6z3MELo) · [Notes](shorts/astra-lip-reading/) · [Transcript](shorts/astra-lip-reading/transcript.md)
 - 2026-12-26 · [Steam Workshop Malware: Subscribe Can Install a Program](https://youtube.com/shorts/J5xVvTGmrmo) · [Notes](shorts/steam-workshop-malware/) · [Transcript](shorts/steam-workshop-malware/transcript.md)
 - 2026-12-26 · [OpenAI's BSD Proof and a 1,000-Year-Old Puzzle](https://youtube.com/shorts/4h8E0eVenVU) · [Notes](shorts/bsd-two-eggs/) · [Transcript](shorts/bsd-two-eggs/transcript.md)
