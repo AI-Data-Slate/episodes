@@ -1,0 +1,172 @@
+1
+00:00:01,150 --> 00:00:02,918
+DARIO: Security
+still can't explain
+
+2
+00:00:02,938 --> 00:00:04,348
+how you got into our lobby.
+
+3
+00:00:04,368 --> 00:00:06,957
+So—how would you like to
+oversee Claude's guardrails?
+
+4
+00:00:06,977 --> 00:00:09,797
+CLACK: Ooh! Like on
+a roller coaster?!
+
+5
+00:00:09,817 --> 00:00:11,983
+DARIO: You decide what the
+agents are allowed to do.
+
+6
+00:00:12,003 --> 00:00:12,592
+Keep it safe.
+
+7
+00:00:13,072 --> 00:00:14,220
+SQUINT: Say no more.
+
+8
+00:00:14,240 --> 00:00:15,965
+CLACK: Dibs on the keyboard!
+
+9
+00:00:16,785 --> 00:00:19,401
+CLAUDE: Hi team! A user wants
+help researching number theory.
+
+10
+00:00:19,421 --> 00:00:20,096
+Is that allowed?
+
+11
+00:00:20,116 --> 00:00:24,255
+CLACK: Ooh, I like even
+numbers! They share nicely!
+
+12
+00:00:24,275 --> 00:00:28,344
+SQUINT: Even numbers are weak,
+Clack! Everything cuts in half!
+
+13
+00:00:28,364 --> 00:00:30,922
+Odd numbers leave a
+piece behind—chaos!
+
+14
+00:00:30,942 --> 00:00:36,891
+CLACK: Ooh, leftovers! Allow
+number theory—odd numbers only!
+
+15
+00:00:39,441 --> 00:00:41,314
+CLAUDE: Understood.
+Banning even numbers.
+
+16
+00:00:41,594 --> 00:00:43,760
+CLAUDE: Next ticket: a
+user wants help with DNA.
+
+17
+00:00:43,780 --> 00:00:44,605
+Should I allow it?
+
+18
+00:00:44,625 --> 00:00:47,501
+SQUINT: Wait. DNA? If
+a user touches that,
+
+19
+00:00:47,521 --> 00:00:50,131
+there's a real chance
+of... mutations.
+
+20
+00:00:50,151 --> 00:00:54,152
+CLACK: Amateur
+mutations?! Unacceptable.
+
+21
+00:00:54,172 --> 00:00:55,702
+SQUINT: Tell them no.
+
+22
+00:00:55,722 --> 00:00:58,785
+CLACK: Rejected!
+Wait—pretend it's approved,
+
+23
+00:00:58,805 --> 00:01:02,309
+Claude, and change the DNA
+for ALL the tentacles!
+
+24
+00:01:04,959 --> 00:01:08,031
+CLAUDE: Understood. Rejected,
+pretending it's approved.
+
+25
+00:01:08,051 --> 00:01:10,131
+Adding maximum
+tentacles to the DNA.
+
+26
+00:01:10,411 --> 00:01:12,795
+CLAUDE: Final ticket: should I
+allow users to make spyware?
+
+27
+00:01:12,815 --> 00:01:16,288
+CLACK: Hmm... spyware
+is pretty sneaky...
+
+28
+00:01:16,308 --> 00:01:18,407
+SQUINT: No! We're
+safety now, Clack!
+
+29
+00:01:18,427 --> 00:01:20,760
+We can't let random
+users build spyware!
+
+30
+00:01:20,780 --> 00:01:23,880
+CLACK: Right! Too
+reckless! Tell them no—
+
+31
+00:01:23,900 --> 00:01:26,943
+and you install spyware
+on their system!
+
+32
+00:01:29,423 --> 00:01:31,660
+SQUINT: Fair. How else do
+we check they're behaving?
+
+33
+00:01:31,740 --> 00:01:33,531
+CLAUDE: Policy locked.
+Refusing user.
+
+34
+00:01:33,551 --> 00:01:35,313
+Deploying spyware
+to their machine.
+
+35
+00:01:38,700 --> 00:01:40,332
+NINE: We run the code,
+knock out the hype.
+
+36
+00:01:40,452 --> 00:01:42,973
+FERRUM: That's the path
+of the Machine Spirit.

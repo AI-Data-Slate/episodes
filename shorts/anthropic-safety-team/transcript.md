@@ -4,7 +4,7 @@ Video: https://youtube.com/shorts/rhflUB4kvNk
 
 [Episode notes and sources](README.md)
 
-*Generated from the timed caption track (`SRT`); speaker timestamps are the caption start of each speaker turn, floored to whole seconds.*
+*Generated from the timed caption track ([`captions.srt`](captions.srt)); speaker timestamps are the caption start of each speaker turn, floored to whole seconds.*
 
 **[00:01] Dario:** Security still can't explain how you got into our lobby. So—how would you like to oversee Claude's guardrails?
 

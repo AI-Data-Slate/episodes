@@ -6,7 +6,7 @@ Anthropic hands Claude's guardrails to Clack and Squint after they teleport into
 
 Published: 2026-12-29
 
-[Timestamped transcript](transcript.md) · [All videos](../../)
+[Timestamped transcript](transcript.md) · [Timed captions (SRT)](captions.srt) · [All videos](../../)
 
 ## Chapters
 
@@ -24,7 +24,7 @@ Clack and Squint (The Azure Architects) are original fictional characters, and t
 ## Credits & Links
 
 - Part 1 (OpenAI EIM1 Short): https://youtube.com/shorts/xJ14JazbnyY
-- Open-source fair-use parody voice model (Dario): https://huggingface.co/mojonk/tech-ceos-rvc
+- Dario parody voice model (AirBudd Dwyer, `mojonk/tech-ceos-rvc`): https://huggingface.co/mojonk/tech-ceos-rvc
 - Playlist (AI Data Slate Field Slates): https://www.youtube.com/playlist?list=PLTcessqrim8s
 
 ## Disclosure
