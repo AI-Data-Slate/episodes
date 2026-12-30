@@ -1,4 +1,4 @@
-# Transcript: Anthropic Hired Two Monsters to Run Claude's Safety
+# Transcript: Claude's safety team is run by monsters!
 
 Video: https://youtube.com/shorts/rhflUB4kvNk
 
