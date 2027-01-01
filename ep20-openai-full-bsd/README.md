@@ -6,7 +6,7 @@ The match to twenty decimals assumed no ghosts. If the full BSD formula and Open
 
 Published: 2027-01-01
 
-[Timestamped transcript](transcript.md) · [Lab](lab/) · [All videos](../)
+[Timestamped transcript](transcript.md) · [All videos](../)
 
 ## Chapters
 
@@ -26,6 +26,8 @@ The example is elliptic curve 389.a1 over the rationals. The conjectural conclus
 The odd-square argument and the positive-integer argument are alternatives. The second retains finiteness, the formula and both lower bounds.
 
 The name and novelty of synthetic arithmetic cohomology are disputed, not decided here. The machine checks concern Lean statements, not this numerical calculation, and do not certify the manuscripts.
+
+For background, the [EP18 numbers lab](https://github.com/AI-Data-Slate/episodes/tree/main/ep18-openai-bsd/lab) explores the same curve. It does not derive or verify the bounds compared in this episode.
 
 ## Sources
 
