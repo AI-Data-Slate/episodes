@@ -9,6 +9,7 @@ Each public video has notes and a timestamped transcript. The dates come from Yo
 
 | Published | Episode | Watch | Resources |
 |---|---|---|---|
+| 2027-01-01 | EP20: OpenAI's Full BSD Claim: Why 20 Decimals Weren't Enough | [YouTube](https://youtu.be/qXl0gOqo0nI) | [Notes](ep20-openai-full-bsd/) · [Transcript](ep20-openai-full-bsd/transcript.md) · [Lab](ep20-openai-full-bsd/lab/) |
 | 2026-12-26 | EP19: Steam Workshop Malware: Does the Approval Queue Fix It? | [YouTube](https://youtu.be/XNs5vFKZmCY) | [Notes](ep19-steam-workshop-malware/) · [Transcript](ep19-steam-workshop-malware/transcript.md) |
 | 2026-12-25 | EP18: OpenAI's BSD Proof, Explained: The $1M Math Problem | [YouTube](https://youtu.be/x8u-UQH62sI) | [Notes](ep18-openai-bsd/) · [Transcript](ep18-openai-bsd/transcript.md) · [Lab](ep18-openai-bsd/lab/) |
 | 2026-12-20 | EP16: AI Hacking Swarms & ARTEX: Did They Break the Internet? | [YouTube](https://youtu.be/p_zonhPw898) | [Notes](ep16-ai-hacking-swarms/) · [Transcript](ep16-ai-hacking-swarms/transcript.md) |
